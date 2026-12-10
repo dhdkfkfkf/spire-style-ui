@@ -1,0 +1,16 @@
+# 构建与发布产物
+build/
+dist/
+mod/*.jar
+spire-style-theme-embedded/
+*.class
+*.log
+
+# 第三方参考素材（AGENTS.md：ArkUI 原包、第三方主题、反编译产物不入库）
+reference/
+
+# 工具生成的主菜单素材（tools/upscale_chars.py）
+src/main/resources/spire-style-mainmenu/
+
+# 提案站的大体积素材，本地保留、不入库
+docs/proposal/assets/

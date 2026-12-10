@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>杀戮尖塔 // SPIRE ARCHIVE</title>
+<link rel="stylesheet" href="hero.css?v=29">
+</head>
+<body class="hero-page">
+<div class="viewport">
+  <div class="stage" id="stage">
+    <div class="bg" id="bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+    <div class="boot"></div>
+    <div class="scanbeam"></div>
+
+    <header class="rail top">
+      <span class="mark">MEGACRIT <b>//</b> SPIRE ARCHIVE</span>
+      <span class="barcode"></span>
+      <span class="dim">TERMINAL 07</span>
+      <a class="rail-link" href="index.html">← 六案对比</a>
+      <a class="rail-link" href="combat.html">战斗 HUD →</a>
+      <a class="rail-link" href="reward.html">奖励 →</a>
+      <a class="rail-link" href="event.html">事件 →</a>
+      <a class="rail-link" href="map.html">地图 →</a>
+      <a class="rail-link" href="shop.html">商店 →</a>
+      <span class="spacer"></span>
+      <span class="dot"></span><span>ONLINE</span>
+      <span class="dim">REV 0.4 / 2026.12.09</span>
+    </header>
+
+    <div class="stamp">CLASSIFIED</div>
+
+    <div class="title-block">
+      <div class="kicker">SPIRE ARCHIVE // 主目录</div>
+      <h1>杀戮尖塔</h1>
+      <div class="latin">SLAY<span>//</span>THE SPIRE</div>
+      <p class="tagline">每一次攀登，都是一次归档。</p>
+      <div class="meta">
+        <span>STATUS <b id="statusText">AWAITING INPUT</b></span>
+        <span>SEED <b>0x5P1R3</b></span>
+        <span>RUN <b>—</b></span>
+      </div>
+    </div>
+
+    <nav class="dossier" id="menu">
+      <button class="row on" data-en="CONTINUE"><span class="idx">01</span><span class="zh">继续攀登</span><span class="en">CONTINUE</span><span class="arrow">→</span></button>
+      <button class="row" data-en="NEW RUN"><span class="idx">02</span><span class="zh">新的轮回</span><span class="en">NEW RUN</span><span class="arrow">→</span></button>
+      <button class="row" data-en="DAILY CLIMB"><span class="idx">03</span><span class="zh">每日挑战</span><span class="en">DAILY CLIMB</span><span class="arrow">→</span></button>
+      <button class="row" data-en="ARCHIVE"><span class="idx">04</span><span class="zh">图鉴</span><span class="en">ARCHIVE</span><span class="arrow">→</span></button>
+      <button class="row" data-en="SETTINGS"><span class="idx">05</span><span class="zh">设置</span><span class="en">SETTINGS</span><span class="arrow">→</span></button>
+      <button class="row" data-en="EXIT"><span class="idx">06</span><span class="zh">退出</span><span class="en">EXIT</span><span class="arrow">→</span></button>
+    </nav>
+
+    <div class="side-note">
+      <span>ARCHIVE INDEX</span>
+      <b>007</b>
+      <span>THE SPIRE</span>
+    </div>
+
+
+    <div class="subject-picker" id="subjectPicker">
+      <span class="subj-label">SUBJECT</span>
+      <button class="subj on" data-src="assets/char-chatgpt.png" data-ghost="assets/char-chatgpt-red.png" data-q="assets/char-chatgpt-q.png" data-tag="CHATGPT" title="切换 AI 娘 · CHATGPT">01</button>
+      <button class="subj" data-src="assets/char-claude.png" data-ghost="assets/char-claude-red.png" data-q="assets/char-claude-q.png" data-tag="CLAUDE" title="切换 AI 娘 · CLAUDE">02</button>
+      <button class="subj" data-src="assets/char-deepseek.png" data-ghost="assets/char-deepseek-red.png" data-q="assets/char-deepseek-q.png" data-tag="DEEPSEEK" title="切换 AI 娘 · DEEPSEEK">03</button>
+      <button class="subj" data-src="assets/char-gemini.png" data-ghost="assets/char-gemini-red.png" data-q="assets/char-gemini-q.png" data-tag="GEMINI" title="切换 AI 娘 · GEMINI">04</button>
+      <button class="subj" data-src="assets/char-glm.png" data-ghost="assets/char-glm-red.png" data-q="assets/char-glm-q.png" data-tag="GLM" title="切换 AI 娘 · GLM">05</button>
+      <button class="subj" data-src="assets/char-kimi.png" data-ghost="assets/char-kimi-red.png" data-q="assets/char-kimi-q.png" data-tag="KIMI" title="切换 AI 娘 · KIMI">06</button>
+      <button class="subj" data-src="assets/char-qwen.png" data-ghost="assets/char-qwen-red.png" data-q="assets/char-qwen-q.png" data-tag="QWEN" title="切换 AI 娘 · QWEN">07</button>
+    </div>
+    <div class="figure-wrap" id="figureWrap">
+      <div class="figure-float">
+        <img class="ghost" id="ghostImg" src="assets/char-chatgpt-red.png" alt="">
+        <img class="figure" id="figureImg" src="assets/char-chatgpt.png" alt="">
+      </div>
+      <div class="figure-tag" id="figureTag">SUBJECT 007 · CHATGPT</div>
+    </div>
+
+
+    <div class="q-mascot" id="qMascot">
+      <div class="q-bubble">ARCHIVE ONLINE</div>
+      <img id="qImg" src="assets/char-chatgpt-q.png" alt="">
+    </div>
+
+    <footer class="rail bottom">
+      <span>↑↓ 选择</span><span>ENTER 确认</span><span>ESC 返回</span>
+      <span class="spacer"></span>
+      <span class="dim">原创概念稿 · 素材由生成/几何构成 · 不含第三方游戏素材</span>
+    </footer>
+  </div>
+</div>
+
+<button class="motion-btn" id="motionBtn">MOTION ON</button>
+<script src="hero.js?v=10"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

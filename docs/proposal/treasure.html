@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 宝箱</title>
+<link rel="stylesheet" href="scene.css?v=1">
+<link rel="stylesheet" href="treasure.css?v=1">
+</head>
+<body>
+
+<div class="proto-controls">
+  <a class="back" href="map.html">← 地图</a>
+  <button class="ratio-btn" id="ratioBtn">RATIO 16:9</button>
+  <button class="ratio-btn" id="motionBtn">MOTION ON</button>
+</div>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg treasure-bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="hud">
+      <header class="top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // TREASURE</div>
+          <div class="act-line">
+            <span class="act-num">07</span>
+            <div class="act-name">
+              <h1>宝箱</h1>
+              <div class="latin">TREASURE</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>SECT. 07</b><span>TREASURE RECORD</span><i></i></div>
+        </div>
+        <div class="top-stats">
+          <div><span>FLOOR</span><b>15</b><small>/ 50</small></div>
+          <div><span>HP</span><b>62</b><small>/ 80</small></div>
+          <div><span>GOLD</span><b>248</b></div>
+        </div>
+        <div class="top-status">
+          <div class="dot"></div>
+          <span>TREASURE <b id="treasureState">SEALED</b></span>
+          <span>RELIC <b>UNKNOWN</b></span>
+        </div>
+      </header>
+
+      <div class="body">
+        <aside class="treasure-art">
+          <div class="art-slot">
+            <div class="spine-label">TREASURE // 07</div>
+            <div class="chest" id="chest">
+              <div class="chest-glow"></div>
+              <div class="chest-lid"></div>
+              <div class="chest-body"></div>
+              <div class="chest-band b1"></div>
+              <div class="chest-band b2"></div>
+              <div class="chest-lock">◈</div>
+            </div>
+            <div class="art-lock">ART LOCKED // 原画不动</div>
+          </div>
+          <button id="openChest">OPEN // 打开封存箱</button>
+          <div class="art-caption">TREASURE 07 // THE CITY</div>
+        </aside>
+
+        <section class="treasure-main">
+          <div class="treasure-kicker">TREASURE RECORD // 宝箱记录</div>
+          <h2>封存箱</h2>
+          <p>箱体没有锁孔，只有一圈旧得发亮的封条。它似乎在等一个愿意打开它的人。</p>
+
+          <div class="relic-locked" id="relicLocked">
+            <span class="lock-mark">?</span>
+            <b>SEALED // 未开启</b>
+            <small>打开封存箱以查看遗物</small>
+          </div>
+
+          <div class="relic-reveal" id="relicReveal">
+            <span>RELIC // 遗物</span>
+            <div class="relic-plate">
+              <i>◈</i>
+              <div>
+                <h3>罗盘</h3>
+                <small>RARE // 稀有</small>
+              </div>
+            </div>
+            <p>每场战斗开始时，抽 1 张牌。若本回合未打出攻击牌，再抽 1 张。</p>
+            <div class="relic-actions">
+              <button id="takeRelic">TAKE RELIC // 取走</button>
+              <button id="leaveRelic">LEAVE // 留下</button>
+            </div>
+          </div>
+
+          <div class="result" id="result">
+            <span>RESULT // 结果</span>
+            <b id="resultText">尚未开启</b>
+            <small id="resultSub">打开封存箱，或直接离开。</small>
+          </div>
+
+          <blockquote class="treasure-quote">
+            <span>EXCERPT // 摘录</span>
+            <p>“箱子记得每一个打开它的人。它不记得他们带走了什么。”</p>
+          </blockquote>
+        </section>
+      </div>
+
+      <footer class="bottom">
+        <div class="manifest">
+          <span>TREASURE LOG</span>
+          <b id="logText">AWAITING OPEN</b>
+        </div>
+        <button id="proceed">PROCEED // 继续 →</button>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="treasure.js?v=1"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

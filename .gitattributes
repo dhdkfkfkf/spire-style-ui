@@ -1,0 +1,19 @@
+# 文本文件统一 LF 存储在仓库中（Windows 检出时按需转换）
+* text=auto eol=lf
+
+# 二进制文件不做行尾转换与合并
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.jar binary
+*.pck binary
+*.ttf binary
+*.otf binary
+*.ogv binary
+*.mp4 binary
+*.wav binary
+*.ogg binary
+*.zst binary
+*.ctex binary
+*.dds binary

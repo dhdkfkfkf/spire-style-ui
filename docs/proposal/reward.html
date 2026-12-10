@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 奖励</title>
+<link rel="stylesheet" href="reward.css?v=4">
+</head>
+<body>
+
+<div class="proto-controls">
+  <a class="back" href="combat.html">← 战斗</a>
+  <button class="ratio-btn" id="ratioBtn">RATIO 16:9</button>
+  <button class="ratio-btn" id="motionBtn">MOTION ON</button>
+  <a class="ratio-btn" href="map.html">地图 →</a>
+</div>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="hud">
+      <header class="top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // REWARDS</div>
+          <div class="act-line">
+            <span class="act-num">04</span>
+            <div class="act-name">
+              <h1>奖励</h1>
+              <div class="latin">REWARDS</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>SECT. 04</b><span>SALVAGE RECORD</span><i></i></div>
+        </div>
+        <div class="top-stats">
+          <div><span>FLOOR</span><b>15</b><small>/ 50</small></div>
+          <div><span>HP</span><b>62</b><small>/ 80</small></div>
+          <div><span>GOLD</span><b id="goldTop">248</b></div>
+        </div>
+        <div class="top-status">
+          <div class="dot"></div>
+          <span>COMBAT <b>CLEARED</b></span>
+          <span>SALVAGE <b>READY</b></span>
+        </div>
+      </header>
+
+      <div class="body">
+        <aside class="summary">
+          <div class="panel-head"><span>COMBAT RECORD</span><b>战斗记录</b></div>
+          <div class="victory"><b>VICTORY</b><span>CLEARED // 已清除</span></div>
+          <div class="enemy-list">
+            <div class="enemy"><span>索引守卫</span><b>INDEX SENTINEL</b><i>12 DMG</i></div>
+            <div class="enemy"><span>纸页幽影</span><b>PAPER WRAITH</b><i>08 DMG</i></div>
+            <div class="enemy"><span>密文猎犬</span><b>CIPHER HOUND</b><i>06 DMG</i></div>
+          </div>
+          <div class="record-stats">
+            <div><span>TURNS</span><b>05</b></div>
+            <div><span>DAMAGE</span><b>12</b></div>
+            <div><span>FLOOR</span><b>15</b></div>
+          </div>
+          <div class="panel-foot">ACT II // THE CITY</div>
+        </aside>
+
+        <section class="reward-main">
+          <div class="reward-head">
+            <span>CHOOSE ONE CARD</span>
+            <b>卡牌三选一</b>
+            <i id="cardCount">0 / 1</i>
+          </div>
+
+          <div class="cards" id="cards">
+            <button class="reward-card" data-name="重击">
+              <div class="card attack">
+                <div class="cost">2</div>
+                <div class="art"><span>原版卡图</span></div>
+                <div class="name">重击</div>
+                <div class="type">ATTACK · 攻击</div>
+                <div class="desc">造成 14 点伤害。</div>
+                <div class="rarity"></div>
+                <div class="card-foot">ARCHIVE // CARD</div>
+              </div>
+              <span class="taken">TAKEN</span>
+            </button>
+
+            <button class="reward-card" data-name="燃烧">
+              <div class="card power">
+                <div class="cost">1</div>
+                <div class="art"><span>原版卡图</span></div>
+                <div class="name">燃烧</div>
+                <div class="type">POWER · 能力</div>
+                <div class="desc">每回合获得 2 点力量。</div>
+                <div class="rarity"></div>
+                <div class="card-foot">ARCHIVE // CARD</div>
+              </div>
+              <span class="taken">TAKEN</span>
+            </button>
+
+            <button class="reward-card" data-name="壁垒">
+              <div class="card skill">
+                <div class="cost">2</div>
+                <div class="art"><span>原版卡图</span></div>
+                <div class="name">壁垒</div>
+                <div class="type">SKILL · 技能</div>
+                <div class="desc">格挡不再在回合开始时清除。</div>
+                <div class="rarity"></div>
+                <div class="card-foot">ARCHIVE // CARD</div>
+              </div>
+              <span class="taken">TAKEN</span>
+            </button>
+          </div>
+
+          <div class="card-actions">
+            <button id="skipCard">SKIP CARD // 跳过</button>
+            <span id="cardState">未选择</span>
+          </div>
+
+          <div class="protocol">
+            <span>REWARD PROTOCOL // 奖励规则</span>
+            <div class="protocol-row"><b>01</b><em>选一张加入牌组</em></div>
+            <div class="protocol-row"><b>02</b><em>战利品单独领取</em></div>
+            <div class="protocol-row"><b>03</b><em>跳过不获得卡牌</em></div>
+          </div>
+        </section>
+
+        <aside class="loot">
+          <div class="panel-head"><span>SALVAGE</span><b>战利品</b></div>
+
+          <button class="loot-row" data-kind="gold" data-value="32">
+            <span class="loot-icon gold">G</span>
+            <span class="loot-text"><b>金币</b><small>GOLD // +32</small></span>
+            <em>CLAIM</em>
+          </button>
+
+          <button class="loot-row" data-kind="relic" data-value="1">
+            <span class="loot-icon relic">◈</span>
+            <span class="loot-text"><b>罗盘</b><small>RELIC // RARE</small></span>
+            <em>CLAIM</em>
+          </button>
+
+          <button class="loot-row" data-kind="potion" data-value="1">
+            <span class="loot-icon potion"><i></i></span>
+            <span class="loot-text"><b>火焰药水</b><small>POTION // COMMON</small></span>
+            <em>CLAIM</em>
+          </button>
+
+          <button id="claimAll">CLAIM ALL // 全部领取</button>
+          <div class="loot-note">ART LOCKED // 原画不动</div>
+        </aside>
+      </div>
+
+      <footer class="bottom">
+        <div class="manifest">
+          <span>REWARD MANIFEST</span>
+          <b id="manifestGold">GOLD +32</b>
+          <b>RELIC 01</b>
+          <b>POTION 01</b>
+          <b id="manifestCard">CARD 0 / 1</b>
+        </div>
+        <button id="proceed">PROCEED // 继续 →</button>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="reward.js?v=1"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "modid": "spirestyle",
+  "name": "AI娘主界面换皮",
+  "author_list": [
+    "dhdkfkfkf"
+  ],
+  "description": "《杀戮尖塔》主界面换皮模组：H1 档案终端风格的主菜单、启动页、确认弹窗与 AI 娘主视觉，支持 7 位角色切换。局内保持原版，兼容花园、求解器、字修等模组。",
+  "version": "0.3.0",
+  "sts_version": "12-18-2022",
+  "mts_version": "3.30.0",
+  "dependencies": [
+    "basemod",
+    "stslib"
+  ]
+}

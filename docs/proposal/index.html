@@ -1,0 +1,813 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE // UI 视觉提案</title>
+<link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body data-dir="A">
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">SPIRE <b>//</b> UI 视觉提案</div>
+    <div class="dirbtns" id="dirbtns">
+      <button data-dir="A" class="on">A · P5 红黑</button>
+      <button data-dir="B">B · P3R 蓝黑</button>
+      <button data-dir="C">C · 系列融合</button>
+      <button data-dir="D">D · 自由创作</button>
+      <button data-dir="E">E · P5 深度</button>
+      <button data-dir="F">F · 绝区零</button>
+    </div>
+    <label class="motion-toggle"><input type="checkbox" id="motion" checked> 动效预览</label>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="hero">
+    <div class="eyebrow">Slay the Spire 1 · Global UI Redesign · Concept Board</div>
+    <h1>RE:<em>SPIRE</em><br>尖塔界面重设计</h1>
+    <p class="lead">
+      不是换皮，是给塔1一套完整的视觉身份。同一套版式骨架，六套方向可切换；
+      下面是主菜单、战斗 HUD、卡牌框架、遗物与药水、地图、商店六个界面的高保真概念稿。
+    </p>
+    <div class="meta">
+      <span class="chip"><b>参考语言</b> Persona 5 / P3R / P4G / Catherine</span>
+      <span class="chip"><b>目标</b> 1920×1080 · 16:9 · 中文优先</span>
+      <span class="chip"><b>阶段</b> 视觉方向评审，不是最终实现</span>
+      <span class="chip"><b>约束</b> 不改玩法、不搬运原素材</span>
+    </div>
+    <div style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap">
+      <a class="btn" href="hero.html" style="text-decoration:none">打开 1920×1080 高保真主菜单 →</a>
+      <a class="btn ghost" href="combat.html" style="text-decoration:none">战斗 HUD →</a>
+      <a class="btn ghost" href="map.html" style="text-decoration:none">地图 →</a>
+      <a class="btn ghost" href="shop.html" style="text-decoration:none">商店 →</a>
+    </div>
+  </section>
+
+  <div class="section-head">
+    <h2>Six Directions</h2>
+    <span>点任意一张切换全部概念稿的配色、字体倾斜与切角。布局骨架共用，方便比较“视觉语言”而不是“画了六张图”。</span>
+  </div>
+
+  <div class="dir-grid">
+    <button class="dir-card on" data-dir="A">
+      <h3>A · P5 红黑</h3>
+      <div class="sub">PERSONA 5 / ROYAL</div>
+      <div class="swatches">
+        <i style="background:#e90000"></i><i style="background:#0a0a0a"></i>
+        <i style="background:#f4efe4"></i><i style="background:#ffd23f"></i>
+      </div>
+      <p>红黑白强对比、漫画网点、粗斜体、撕纸与斜切。最街头、最有“反叛”气质。</p>
+      <div class="fit">与塔1原画融合：中 · 实现难度：中</div>
+    </button>
+    <button class="dir-card" data-dir="B">
+      <h3>B · P3R 蓝黑</h3>
+      <div class="sub">PERSONA 3 RELOAD</div>
+      <div class="swatches">
+        <i style="background:#22a7f0"></i><i style="background:#04101d"></i>
+        <i style="background:#eaf6ff"></i><i style="background:#ff5c8a"></i>
+      </div>
+      <p>深夜蓝、垂直分割、细线信息层、流动转场。冷静、现代、信息密度高。</p>
+      <div class="fit">与塔1原画融合：高 · 实现难度：低</div>
+    </button>
+    <button class="dir-card" data-dir="C">
+      <h3>C · 系列融合</h3>
+      <div class="sub">P3 + P4 + P5</div>
+      <div class="swatches">
+        <i style="background:#ff2d55"></i><i style="background:#35b8ff"></i>
+        <i style="background:#ffd23f"></i><i style="background:#0b0b0f"></i>
+      </div>
+      <p>红做主强调、蓝做信息、黄做奖励；保留塔1的暖色卡面。最像“一个系列”，也最适合长期扩展。</p>
+      <div class="fit">与塔1原画融合：高 · 实现难度：中</div>
+    </button>
+    <button class="dir-card" data-dir="D">
+      <h3>D · 自由创作</h3>
+      <div class="sub">HADES · LIBRARY · CATHERINE</div>
+      <div class="swatches">
+        <i style="background:#d4a24c"></i><i style="background:#7fd1c1"></i>
+        <i style="background:#b23a48"></i><i style="background:#14100c"></i>
+      </div>
+      <p>金线、深木、衬线标题、几何块面。更“塔”而不是更“校园”，适合做长期主题。</p>
+      <div class="fit">与塔1原画融合：最高 · 实现难度：中高</div>
+    </button>
+    <button class="dir-card" data-dir="E">
+      <h3>E · P5 深度</h3>
+      <div class="sub">PERSONA 5 / ROYAL · OFFICIAL TOKENS</div>
+      <div class="swatches">
+        <i style="background:#e90000"></i><i style="background:#111111"></i>
+        <i style="background:#f9f9f9"></i><i style="background:#fefc09"></i>
+      </div>
+      <p>红场、黑白纸片、±2° 旋转、漫画网点。最接近原作，但长时间战斗更累。</p>
+      <div class="fit">融合度：低 · 实现难度：中 · 长时舒适：低</div>
+    </button>
+    <button class="dir-card" data-dir="F">
+      <h3>F · 绝区零</h3>
+      <div class="sub">ZENLESS ZONE ZERO</div>
+      <div class="swatches">
+        <i style="background:#f2e900"></i><i style="background:#121316"></i>
+        <i style="background:#f5f1e8"></i><i style="background:#ff3b5c"></i>
+      </div>
+      <p>黄黑工业、胶带/条码、圆角厚板、TV 噪点。冲击力最强，适合 HUD 与商店。</p>
+      <div class="fit">融合度：中 · 实现难度：中高 · 长时舒适：中</div>
+    </button>
+  </div>
+
+  <div class="section-head" id="style-tile">
+    <h2>Style Tile</h2>
+    <span>先把“风格”拆成可执行的令牌：字体、色比、材质、状态件。切换方向，整块一起变。</span>
+  </div>
+
+  <div class="tile-grid">
+    <div class="tile tile-type">
+      <div class="tile-label">Typography</div>
+      <div class="aa">Aa</div>
+      <div class="cn">尖塔 / 档案</div>
+      <div class="tile-meta">Display: Oswald 700<br>正文: 系统黑体 400/700<br>数字: 窄体、全大写</div>
+      <div class="tile-scale"><span>DISPLAY 64</span><span>TITLE 28</span><span>BODY 14</span></div>
+    </div>
+    <div class="tile tile-color">
+      <div class="tile-label">Color Ratio</div>
+      <div class="ratio">
+        <i style="width:58%;background:var(--bg)"></i>
+        <i style="width:22%;background:var(--panel)"></i>
+        <i style="width:12%;background:var(--accent)"></i>
+        <i style="width:8%;background:var(--accent3)"></i>
+      </div>
+      <div class="ratio-row"><span>FIELD 58</span><span>PANEL 22</span><span>STATE 12</span><span>REWARD 8</span></div>
+      <div class="swatches2">
+        <i style="background:var(--bg)"></i><i style="background:var(--panel)"></i>
+        <i style="background:var(--ink)"></i><i style="background:var(--accent)"></i>
+        <i style="background:var(--accent2)"></i><i style="background:var(--accent3)"></i>
+      </div>
+      <div class="tile-meta">强调色不超过 15%；HP / 格挡 / 意图保留功能色。</div>
+    </div>
+    <div class="tile tile-texture">
+      <div class="tile-label">Material</div>
+      <div class="texture-row">
+        <div class="tex halftone"></div>
+        <div class="tex scan"></div>
+        <div class="tex paper"></div>
+      </div>
+      <div class="tile-meta">网点 / 扫描线 / 纸纹；透明度 ≤ 8%，可全局关闭。</div>
+    </div>
+    <div class="tile tile-states">
+      <div class="tile-label">States</div>
+      <div class="state-row">
+        <button class="btn">已选中</button>
+        <button class="btn ghost">悬停 / 可用</button>
+        <button class="btn" style="opacity:.35">不可用</button>
+      </div>
+      <div class="tile-meta">选中 = 实色块 + 位移；悬停 = 半幅；禁用 = 去饱和，不旋转。</div>
+    </div>
+  </div>
+
+  <div class="section-head" id="screens">
+    <h2>Six Screens</h2>
+    <span>六屏为 2/3 缩略（1280×720）；高保真页按游戏原生 1920×1080 制作。</span>
+  </div>
+
+  <!-- 01 MAIN MENU -->
+  <section class="screen-block" id="menu">
+    <div>
+      <div class="stage-head"><span class="no">01</span><h3>主菜单</h3><span class="en">Main Menu</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill gridlines"></div>
+        <div class="halftone" style="left:760px;top:-160px;width:700px;height:700px;border-radius:50%;opacity:.5"></div>
+        <div class="diag" style="left:-260px;top:520px;height:300px;opacity:.9"></div>
+        <div class="diag" style="left:-200px;top:610px;height:140px;background:var(--ink);opacity:.10"></div>
+
+        <svg class="menu-figure" viewBox="0 0 520 620" aria-hidden="true">
+          <defs>
+            <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="var(--panel2)"/>
+              <stop offset="1" stop-color="var(--panel)"/>
+            </linearGradient>
+          </defs>
+          <circle cx="262" cy="104" r="62" fill="var(--panel2)" stroke="var(--line)" stroke-width="3"/>
+          <path d="M222 158 L302 158 L350 250 L370 560 L154 560 L174 250 Z" fill="url(#coat)" stroke="var(--ink)" stroke-width="3"/>
+          <path d="M238 250 L286 250 L270 560 L254 560 Z" fill="var(--accent)" opacity=".92"/>
+          <path d="M196 286 L150 470 L176 486 L220 330 Z" fill="var(--panel2)" stroke="var(--line)" stroke-width="3"/>
+          <path d="M328 286 L374 470 L348 486 L304 330 Z" fill="var(--panel2)" stroke="var(--line)" stroke-width="3"/>
+          <path d="M214 560 L306 560" stroke="var(--accent3)" stroke-width="6"/>
+          <circle cx="262" cy="104" r="40" fill="none" stroke="var(--accent)" stroke-width="3" stroke-dasharray="6 10"/>
+        </svg>
+
+        <div class="menu-logo">
+          <div class="kicker">A GLOBAL UI REDESIGN // 2026</div>
+          <h1>尖塔<br><span class="thin">RE:SPIRE</span></h1>
+          <div class="sub"><i></i> 每一次攀登，都是一次自我重写</div>
+        </div>
+
+        <nav class="menu-list">
+          <button class="menu-item on"><span class="num">01</span> 继续攀登 <span class="arrow">→</span></button>
+          <button class="menu-item"><span class="num">02</span> 新的轮回</button>
+          <button class="menu-item"><span class="num">03</span> 每日挑战</button>
+          <button class="menu-item"><span class="num">04</span> 图鉴</button>
+          <button class="menu-item"><span class="num">05</span> 设置</button>
+          <button class="menu-item"><span class="num">06</span> 退出</button>
+        </nav>
+
+        <div class="menu-sticker">DESIGN PROPOSAL<br>NOT FINAL ART</div>
+        <div class="menu-foot"><span>中 / EN</span><span>键鼠</span><span>MOD: ARKUI-LIKE</span></div>
+        <div class="menu-ver">SPIRE UI CONCEPT · v0.1 · 1920×1080</div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>继续 / 新游戏 / 每日 / 图鉴 / 设置 / 退出 的入口顺序与键盘导航。</li>
+        <li>存档槽、版本号、语言切换的位置逻辑。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>斜切主视觉、巨型标题、选中项的实色块与位移。</li>
+        <li>右侧角色剪影 + 网点圆 + 斜纹带，建立统一背景语法。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>巨型标题占宽，中文标题需单独排版，不能直接套英文斜体。</li>
+        <li>背景动画必须低频，避免主菜单长时间停留时干扰。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>MainMenuScreen / MenuButton / TitleBackground</dd>
+        <dt>补丁点</dt><dd>render 叠绘 + ImageMaster 路径覆盖</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- 02 COMBAT HUD -->
+  <section class="screen-block" id="combat">
+    <div>
+      <div class="stage-head"><span class="no">02</span><h3>战斗 HUD</h3><span class="en">Combat HUD</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill gridlines" style="opacity:.18"></div>
+        <div class="stripes" style="left:0;top:0;width:1280px;height:720px"></div>
+        <div class="halftone" style="left:1040px;top:80px;width:300px;height:300px;border-radius:50%;opacity:.18"></div>
+
+        <div class="combat-top">
+          <div class="hp"><span class="orb">HP</span><span class="stat">62 / 80</span></div>
+          <div class="stat">金币 <b>248</b></div>
+          <div class="stat">层数 <b>12</b></div>
+          <div class="right">
+            <span class="pill">抽牌 18</span>
+            <span class="pill">弃牌 6</span>
+            <span class="pill">消耗 2</span>
+          </div>
+        </div>
+
+        <div class="relic-row">
+          <div class="relic active">A</div><div class="relic">B</div><div class="relic">C</div>
+          <div class="relic">D</div><div class="relic">E</div><div class="relic">F</div>
+        </div>
+
+        <div class="turn-banner">PLAYER TURN // 你的回合</div>
+
+        <div class="enemy" style="left:742px;top:214px">
+          <div class="intent">⚔ 12</div><div class="body"></div>
+          <div class="name">哨卫 · SENTRY</div><div class="hpbar hurt"><i style="width:64%"></i></div>
+        </div>
+        <div class="enemy" style="left:922px;top:186px">
+          <div class="intent">✦ 8</div><div class="body"></div>
+          <div class="name">尖刺 · SPIKER</div><div class="hpbar"><i style="width:82%"></i></div>
+        </div>
+        <div class="enemy" style="left:1102px;top:222px">
+          <div class="intent">☠ 6</div><div class="body"></div>
+          <div class="name">低语 · WHISPER</div><div class="hpbar hurt"><i style="width:38%"></i></div>
+        </div>
+
+        <div class="player">
+          <div class="body"></div>
+          <div class="block">9</div>
+          <div class="hpbar"><i style="width:78%"></i></div>
+        </div>
+
+        <div class="energy">3<small>ENERGY</small></div>
+
+        <div class="hand">
+          <div class="card-mini hovered">
+            <div class="cost">1</div><div class="art"></div>
+            <div class="cname">打击</div><div class="ctype">ATTACK</div>
+            <div class="cdesc">造成 6 点伤害。</div>
+          </div>
+          <div class="card-mini">
+            <div class="cost">1</div><div class="art"></div>
+            <div class="cname">防御</div><div class="ctype">SKILL</div>
+            <div class="cdesc">获得 5 点格挡。</div>
+          </div>
+          <div class="card-mini">
+            <div class="cost">2</div><div class="art"></div>
+            <div class="cname">重击</div><div class="ctype">ATTACK</div>
+            <div class="cdesc">造成 14 点伤害。</div>
+          </div>
+          <div class="card-mini">
+            <div class="cost">1</div><div class="art"></div>
+            <div class="cname">燃烧</div><div class="ctype">POWER</div>
+            <div class="cdesc">每回合失去 1 点生命，获得 2 点力量。</div>
+          </div>
+          <div class="card-mini">
+            <div class="cost">2</div><div class="art"></div>
+            <div class="cname">壁垒</div><div class="ctype">SKILL</div>
+            <div class="cdesc">格挡在回合开始时不清除。</div>
+          </div>
+        </div>
+
+        <div class="endturn">结束<br>回合</div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>顶栏信息顺序、能量/血/格挡的位置、手牌扇形与点击热区。</li>
+        <li>结束回合按钮的不可用态与脉冲提示。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>血条改“刻度条”，格挡改六边形；意图用高对比符号。</li>
+        <li>手牌用统一牌框，悬停抬升 + 描边，不改变出牌判定。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>信息密度最高的界面，任何装饰都不能压住数值与意图。</li>
+        <li>1920 以下缩放时，手牌宽度和牌名要优先保可读。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>TopPanel / EndTurnButton / EnergyOrb / AbstractCard / AbstractMonster</dd>
+        <dt>补丁点</dt><dd>Postfix 叠绘 + 卡牌 render 内绘</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- 03 CARD FRAME -->
+  <section class="screen-block" id="cards">
+    <div>
+      <div class="stage-head"><span class="no">03</span><h3>卡牌框架</h3><span class="en">Card Frame</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill gridlines" style="opacity:.16"></div>
+        <div class="halftone" style="left:-120px;bottom:-180px;width:520px;height:520px;border-radius:50%;opacity:.2"></div>
+        <div class="kicker" style="position:absolute;left:60px;top:54px">CARD SYSTEM // 卡牌系统</div>
+        <h1 class="display" style="position:absolute;left:56px;top:76px;font-size:46px;margin:0">FRAME<br>ANATOMY</h1>
+
+        <div class="card-stage">
+          <div class="big-card attack">
+            <div class="cost">1</div>
+            <div class="art"></div>
+            <div class="cname">打击</div>
+            <div class="ctype">ATTACK · 攻击</div>
+            <div class="cdesc">造成 6 点伤害。</div>
+            <div class="rarity"></div>
+          </div>
+          <div class="big-card skill">
+            <div class="cost">1</div>
+            <div class="art"></div>
+            <div class="cname">防御</div>
+            <div class="ctype">SKILL · 技能</div>
+            <div class="cdesc">获得 5 点格挡。</div>
+            <div class="rarity"></div>
+          </div>
+          <div class="big-card power upgraded">
+            <div class="cost">3</div>
+            <div class="art"></div>
+            <div class="cname">恶魔形态</div>
+            <div class="ctype">POWER · 能力</div>
+            <div class="cdesc">每回合获得 2 点力量。</div>
+            <div class="rarity"></div>
+          </div>
+        </div>
+
+        <div class="card-notes">
+          <h4>Frame Anatomy</h4>
+          <div class="line"><b>费用</b> 左上圆环，颜色随费用类型变化；升级后加外环。</div>
+          <div class="line"><b>类型</b> 名称下方细条 + 图标；攻击/技能/能力/状态/诅咒。</div>
+          <div class="line"><b>卡图</b> 固定窗口，不裁切原图主体；网点作为底纹。</div>
+          <div class="line"><b>描述</b> 底部安全区，字号随长度自适应，不压数值。</div>
+          <div class="line"><b>稀有度</b> 整圈描边：普通灰 / 罕见蓝 / 稀有金。</div>
+          <div class="line"><b>升级</b> 右上角 + 与更亮的外发光，不改卡面。</div>
+
+          <h4 style="margin-top:18px">Variants</h4>
+          <div class="variant-row">
+            <div class="variant common">普通</div>
+            <div class="variant uncommon">罕见</div>
+            <div class="variant rare">稀有</div>
+            <div class="variant upg">升级</div>
+            <div class="variant curse">诅咒</div>
+          </div>
+        </div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>卡牌 250×190 的点击/拖拽热区、费用与描述的实际数值文本。</li>
+        <li>升级、稀有度、卡牌类型的原版判定逻辑。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>牌框、费用环、类型条、稀有度描边、卡图底纹。</li>
+        <li>卡名与描述的字号/行距，确保中文不挤。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>牌框是最高频元素，描边太粗会吃掉卡图；建议 2–3px。</li>
+        <li>塔1卡面比例固定，任何外扩都要在 250×190 内解决。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>AbstractCard.render / ImageMaster.CARD_FRAME_*</dd>
+        <dt>补丁点</dt><dd>路径覆盖 + render 内绘</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- 04 RELICS / POTIONS -->
+  <section class="screen-block" id="relics">
+    <div>
+      <div class="stage-head"><span class="no">04</span><h3>遗物与药水</h3><span class="en">Relics &amp; Potions</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill gridlines" style="opacity:.14"></div>
+        <div class="kicker" style="position:absolute;left:56px;top:54px">INVENTORY // 藏品</div>
+        <h1 class="display" style="position:absolute;left:56px;top:76px;font-size:44px;margin:0">RELICS<br>&amp; POTIONS</h1>
+
+        <div class="relic-grid">
+          <div class="relic-box rare">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent3)" stroke-width="3">
+              <circle cx="32" cy="32" r="22"/><path d="M32 12 L38 32 L32 52 L26 32 Z"/>
+            </svg><span class="lbl">罗盘</span>
+          </div>
+          <div class="relic-box uncommon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent2)" stroke-width="3">
+              <path d="M32 8 L44 46 L32 38 L20 46 Z"/><path d="M32 38 L32 58"/>
+            </svg><span class="lbl">断刃</span>
+          </div>
+          <div class="relic-box common">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--muted)" stroke-width="3">
+              <path d="M32 54 C10 38 8 22 20 16 C27 12 32 18 32 18 C32 18 37 12 44 16 C56 22 54 38 32 54 Z"/>
+            </svg><span class="lbl">心石</span>
+          </div>
+          <div class="relic-box uncommon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent2)" stroke-width="3">
+              <ellipse cx="32" cy="32" rx="24" ry="14"/><circle cx="32" cy="32" r="7"/>
+            </svg><span class="lbl">窥视</span>
+          </div>
+          <div class="relic-box common">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--muted)" stroke-width="3">
+              <circle cx="32" cy="32" r="20"/><path d="M32 20 V44 M26 28 H38"/>
+            </svg><span class="lbl">古币</span>
+          </div>
+          <div class="relic-box rare">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent3)" stroke-width="3">
+              <path d="M40 10 C28 18 22 30 24 44 C30 38 40 30 46 18 Z"/><path d="M24 44 L16 54"/>
+            </svg><span class="lbl">羽笔</span>
+          </div>
+          <div class="relic-box uncommon">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent2)" stroke-width="3">
+              <path d="M20 16 H44 V34 C44 46 32 52 32 52 C32 52 20 46 20 34 Z"/>
+              <circle cx="27" cy="30" r="2" fill="var(--accent2)"/><circle cx="37" cy="30" r="2" fill="var(--accent2)"/>
+            </svg><span class="lbl">骨灯</span>
+          </div>
+          <div class="relic-box rare">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent3)" stroke-width="3">
+              <rect x="20" y="26" width="24" height="28" rx="3"/><path d="M26 26 V18 H38 V26"/><path d="M32 34 V46"/>
+            </svg><span class="lbl">提灯</span>
+          </div>
+        </div>
+
+        <div class="potion-row">
+          <div class="potion">
+            <div class="neck"></div><div class="cap"></div>
+            <div class="glass"><i style="background:#e34b4b"></i></div>
+            <div class="pname">火焰药水</div>
+          </div>
+          <div class="potion">
+            <div class="neck"></div><div class="cap"></div>
+            <div class="glass"><i style="background:var(--accent2)"></i></div>
+            <div class="pname">格挡药水</div>
+          </div>
+          <div class="potion">
+            <div class="neck"></div><div class="cap"></div>
+            <div class="glass"><i style="background:var(--accent3)"></i></div>
+            <div class="pname">力量药水</div>
+          </div>
+        </div>
+
+        <div class="tooltip">
+          <div class="tt-cost">1</div>
+          <div class="tt-kind">RELIC // 遗物</div>
+          <h4>罗盘</h4>
+          <div class="tt-rarity">稀有 · RARE</div>
+          <div class="tt-desc">每场战斗开始时，抽 1 张牌。若本回合未打出攻击牌，再抽 1 张。</div>
+          <div class="tt-flavor">“方向不是答案，只是让你敢继续走。”</div>
+        </div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>遗物 64×64 的命中区、悬浮 tooltip 的触发与换行。</li>
+        <li>药水槽位、使用/丢弃弹窗与手柄焦点顺序。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>遗物底座形状与稀有度描边；药水瓶型与液体颜色。</li>
+        <li>tooltip 改成“档案卡”版式，数值与风味分层。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>遗物图标必须一眼区分，不能为了风格牺牲辨识度。</li>
+        <li>药水颜色是功能信息，主题色不能覆盖全部。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>AbstractRelic / PotionPopUp / TipHelper</dd>
+        <dt>补丁点</dt><dd>render 叠绘 + tooltip 版式重绘</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- 05 MAP -->
+  <section class="screen-block" id="map">
+    <div>
+      <div class="stage-head"><span class="no">05</span><h3>地图</h3><span class="en">Map</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill halftone" style="opacity:.12"></div>
+        <div class="autofill gridlines" style="opacity:.22"></div>
+        <div class="diag" style="left:-300px;top:640px;height:180px;opacity:.55"></div>
+
+        <div class="act-banner">
+          <span class="no">01</span>
+          <div><h3>城市</h3><div class="sub">ACT II // THE CITY</div></div>
+        </div>
+
+        <svg class="map-svg" viewBox="0 0 940 560" aria-hidden="true">
+          <g stroke="var(--line)" stroke-width="3" fill="none" opacity=".8">
+            <path d="M80 500 L210 500 L300 420 L380 340 L300 260 L380 180"/>
+            <path d="M80 500 L150 420 L220 340 L300 260"/>
+            <path d="M210 500 L300 420 L450 420 L540 340 L470 260 L560 180 L470 100"/>
+            <path d="M340 500 L450 420 L540 340 L640 260 L560 180"/>
+            <path d="M470 500 L600 420 L700 340 L640 260"/>
+            <path d="M600 500 L600 420 L540 340"/>
+            <path d="M730 500 L750 420 L700 340"/>
+            <path d="M860 500 L750 420"/>
+            <path d="M470 100 L470 20"/>
+          </g>
+          <g stroke="var(--accent)" stroke-width="4" fill="none" opacity=".95">
+            <path d="M80 500 L210 500 L300 420 L380 340 L470 260 L560 180 L470 100 L470 20"/>
+          </g>
+
+          <g class="map-node">
+            <circle cx="80" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="210" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="340" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="470" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="600" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="730" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="860" cy="500" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+
+            <circle cx="150" cy="420" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="300" cy="420" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="450" cy="420" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="600" cy="420" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="750" cy="420" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+
+            <circle cx="220" cy="340" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="380" cy="340" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="540" cy="340" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="700" cy="340" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+
+            <circle cx="300" cy="260" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <polygon points="470,244 486,260 470,276 454,260" fill="var(--panel)" stroke="var(--accent3)" stroke-width="3"/>
+            <circle cx="640" cy="260" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+
+            <circle cx="380" cy="180" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <circle cx="560" cy="180" r="13" fill="var(--panel)" stroke="var(--ink)" stroke-width="3"/>
+            <rect x="458" y="88" width="24" height="24" fill="var(--panel)" stroke="var(--accent3)" stroke-width="3" transform="rotate(45 470 100)"/>
+
+            <g class="map-node active">
+              <polygon points="470,0 494,24 470,48 446,24" fill="var(--accent)" stroke="var(--ink)" stroke-width="3"/>
+            </g>
+          </g>
+
+          <g fill="var(--muted)" font-size="10" font-family="Segoe UI, Microsoft YaHei, sans-serif" letter-spacing="1">
+            <text x="96" y="530">起点</text>
+            <text x="446" y="70">BOSS</text>
+          </g>
+        </svg>
+
+        <div class="map-legend">
+          <h4>Map Legend</h4>
+          <div class="legend-row"><span class="legend-dot fight"></span> 战斗</div>
+          <div class="legend-row"><span class="legend-dot elite"></span> 精英</div>
+          <div class="legend-row"><span class="legend-dot rest"></span> 休息处</div>
+          <div class="legend-row"><span class="legend-dot shop"></span> 商店</div>
+          <div class="legend-row"><span class="legend-dot event"></span> 未知</div>
+          <div class="legend-row"><span class="legend-dot boss"></span> 首领</div>
+          <div class="hair" style="margin:12px 0"></div>
+          <div style="font-size:11px;color:var(--muted);line-height:1.6">
+            悬停同类节点高亮、其余变暗；点击钉住图例。已走路径用强调色。
+          </div>
+        </div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>节点坐标、连边、可达性判定与点击热区全部沿用原版。</li>
+        <li>图例筛选、缩放与拖拽行为。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>节点形状按房间类型区分；连线改虚线/强调色。</li>
+        <li>幕名横幅、背景等高线与图例面板。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>地图坐标由游戏生成，不能改动布局算法，只能改绘制。</li>
+        <li>彩色节点必须保留类型可辨性，不能只靠颜色。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>DungeonMapScreen / MapRoomNode / AbstractDungeon.map</dd>
+        <dt>补丁点</dt><dd>render Postfix 叠绘</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <!-- 06 SHOP -->
+  <section class="screen-block" id="shop">
+    <div>
+      <div class="stage-head"><span class="no">06</span><h3>商店</h3><span class="en">Shop</span></div>
+      <div class="stage-wrap"><div class="stage">
+        <div class="autofill gridlines" style="opacity:.16"></div>
+        <div class="halftone" style="left:900px;bottom:-160px;width:520px;height:520px;border-radius:50%;opacity:.18"></div>
+        <div class="diag" style="left:-280px;top:600px;height:200px;opacity:.5"></div>
+
+        <div class="shop-gold"><span class="coin">G</span> 248</div>
+
+        <div class="merchant">
+          <div class="hood"></div>
+          <div class="body"></div>
+          <div class="label">MERCHANT // 商人</div>
+          <div style="position:absolute;left:18px;top:300px;width:54px;height:120px;border:2px solid var(--line);background:var(--panel2)"></div>
+          <div style="position:absolute;right:10px;top:330px;width:40px;height:90px;border:2px solid var(--line);background:var(--panel)"></div>
+        </div>
+
+        <div class="shop-row">
+          <div class="shop-item">
+            <div class="card-mini"><div class="cost">1</div><div class="art"></div><div class="cname">打击</div><div class="ctype">ATTACK</div><div class="cdesc">造成 6 点伤害。</div></div>
+            <div class="price">45 G</div>
+          </div>
+          <div class="shop-item">
+            <div class="card-mini"><div class="cost">2</div><div class="art"></div><div class="cname">重击</div><div class="ctype">ATTACK</div><div class="cdesc">造成 14 点伤害。</div></div>
+            <div class="price">78 G</div>
+          </div>
+          <div class="shop-item">
+            <div class="card-mini"><div class="cost">1</div><div class="art"></div><div class="cname">燃烧</div><div class="ctype">POWER</div><div class="cdesc">每回合获得 2 点力量。</div></div>
+            <div class="price">120 G</div>
+          </div>
+          <div class="shop-item">
+            <div class="card-mini"><div class="cost">2</div><div class="art"></div><div class="cname">壁垒</div><div class="ctype">SKILL</div><div class="cdesc">格挡不再清除。</div></div>
+            <div class="price">96 G</div>
+          </div>
+        </div>
+
+        <div class="shop-bottom">
+          <div class="relic-box uncommon" style="width:78px;height:78px">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent2)" stroke-width="3"><circle cx="32" cy="32" r="20"/><path d="M32 18 V46 M24 26 H40"/></svg>
+            <div class="price">150 G</div>
+          </div>
+          <div class="relic-box rare" style="width:78px;height:78px">
+            <svg viewBox="0 0 64 64" fill="none" stroke="var(--accent3)" stroke-width="3"><path d="M32 8 L44 46 L32 38 L20 46 Z"/></svg>
+            <div class="price">210 G</div>
+          </div>
+          <div class="potion" style="transform:scale(.82);transform-origin:bottom left">
+            <div class="neck"></div><div class="cap"></div>
+            <div class="glass"><i style="background:var(--accent2)"></i></div>
+            <div class="pname">格挡药水</div>
+          </div>
+        </div>
+
+        <div class="shop-service">
+          <h4>删除卡牌</h4>
+          <p>从牌组中永久移除一张卡。<br>价格随次数上升。</p>
+          <div class="btn ghost" style="margin-top:12px">75 G · 选择卡牌</div>
+        </div>
+      </div></div>
+    </div>
+    <aside class="notes">
+      <h4>保留</h4>
+      <ul class="keep">
+        <li>商品槽位、价格判定、购买/刷新逻辑与删牌流程。</li>
+        <li>商人的点击区域与离开方式。</li>
+      </ul>
+      <h4>重绘</h4>
+      <ul class="redraw">
+        <li>货架布局、价签贴纸、服务面板、金币显示。</li>
+        <li>商店背景改用“摊位 + 网点”，不遮商品。</li>
+      </ul>
+      <h4>风险</h4>
+      <ul class="risk">
+        <li>商店是信息+决策界面，价签必须比装饰更醒目。</li>
+        <li>商品卡与手牌共用牌框，改框要一起验证。</li>
+      </ul>
+      <dl class="kv">
+        <dt>对应类</dt><dd>ShopScreen / MerchantRoom / purgeCard</dd>
+        <dt>补丁点</dt><dd>render Postfix + 槽位重排</dd>
+      </dl>
+    </aside>
+  </section>
+
+  <div class="section-head" id="research">
+    <h2>Research Basis</h2>
+    <span>八个仓库的源码、许可证、可运行性与“视觉参考 / 技术复用”分开评估。</span>
+  </div>
+  <table class="tech-table">
+    <thead><tr><th>仓库</th><th>许可证</th><th>能直接跑吗</th><th>值得借鉴</th><th>风险 / 结论</th></tr></thead>
+    <tbody>
+      <tr><td><b>persona-5-skills</b></td><td>MIT</td><td>4 个纯静态 HTML</td><td>网点配方、−15°~−25° 斜切、阶梯菜单、缓动曲线</td><td>外链纹理；可安全参考与复用</td></tr>
+      <tr><td><b>persona5-web</b></td><td>MIT + 免责声明</td><td>否，Vite + JSX</td><td>逐字错位排版、双 SVG 选中板、clip-path 行</td><td>缺音频导致构建失败；提交了疑似 token；不可直接依赖</td></tr>
+      <tr><td><b>persona-menu</b></td><td>无（package 写 ISC）</td><td>是，预构建 build/</td><td>1280×720 舞台缩放、视频换场状态机、转场时长</td><td>205MB、含游戏视频/字体；仅视觉参考，不可复用</td></tr>
+      <tr><td><b>persona-5-chatbot</b></td><td>无</td><td>否，TanStack + API key</td><td>GSAP 气泡/连接线/花瓣；像素上限斜切</td><td>商业字体 Optima、无许可证；只读参考</td></tr>
+      <tr><td><b>zenless-ui</b></td><td>MIT</td><td>否，Vue SPA（有线上 Demo）</td><td>SCSS token/mixin、斜切 Tab、全局动画相位同步</td><td>文档页外链官方视频；代码可复用性最高</td></tr>
+      <tr><td><b>InterKnot-Web</b></td><td>—</td><td>仓库 404</td><td>已删除或转私有；同名替代仓库未核验</td><td>不要用它做依据</td></tr>
+      <tr><td><b>ZZZ-Chat</b></td><td>无（package 写 ISC）</td><td>否，Vite（有线上 Demo）</td><td>黄黑 DM 版式、超大斜向跑马灯、圆角胶囊</td><td>单体 110KB JSX、未授权素材/字体；只读参考</td></tr>
+      <tr><td><b>zzz-yixuan-webui</b></td><td>无（README 称 MIT）</td><td>是，纯静态</td><td>干净 CSS 变量、三栏响应式、辉光/玻璃</td><td>README 过度宣传、无授权文件；只读参考</td></tr>
+    </tbody>
+  </table>
+
+  <div class="principles" style="margin-top:18px">
+    <div class="principle"><b>P5 设计 DNA（E）</b><span>红场 <code>#E90000</code>、黑 <code>#393939</code>、纸白 <code>#F9F9F9</code>；Oswald + Helvetica Neue；选中态 <code>translate(±5px) rotate(±2deg)</code>；网点、撕纸、阶梯菜单；0.1s 选择反馈，<code>hurueru</code> 抖动只用于暴击/弱点。适合菜单、结算、奖励揭晓，不适合全屏战斗。</span></div>
+    <div class="principle"><b>绝区零设计 DNA（F）</b><span>黄 <code>#FFD100</code>、黑 <code>#0A0A0A</code>、奶油 <code>#F5F5F5</code>、青 <code>#00E5FF</code>、红 <code>#FF3D00</code>；圆角厚板、胶囊 Tab、黄黑警示条、胶带/条码、TV 扫描线；按钮反馈可做全局相位同步。适合 HUD、商店、宝箱，不适合地图/百科。</span></div>
+    <div class="principle"><b>代码复用边界</b><span>只有 <b>persona-5-skills</b> 和 <b>zenless-ui</b> 是 MIT，可在保留版权声明的前提下复用少量 CSS/mixin；其余仓库无许可证或含游戏素材，只能看效果、不能搬代码与资源。Web 代码也不等于塔1模组实现，最终要落到 Java / ModTheSpire 补丁。</span></div>
+  </div>
+
+  <div class="section-head" id="compare">
+    <h2>Comparison</h2>
+    <span>同一套六屏骨架下，六套方向的覆盖力、一致性与长期游玩舒适度。</span>
+  </div>
+  <table class="tech-table">
+    <thead><tr><th>方案</th><th>六屏覆盖</th><th>视觉一致</th><th>长时舒适</th><th>辨识度</th><th>实现成本</th><th>结论</th></tr></thead>
+    <tbody>
+      <tr><td><b>A · P5 红黑</b></td><td>6/6</td><td>高</td><td>中低</td><td>极高</td><td>中</td><td>主菜单 / 结算 / 奖励揭晓最佳</td></tr>
+      <tr><td><b>B · P3R 蓝黑</b></td><td>6/6</td><td>高</td><td>高</td><td>中</td><td>低</td><td>最耐看，但个性最弱</td></tr>
+      <tr class="best"><td><b>C · 系列融合</b></td><td>6/6</td><td>高</td><td>高</td><td>高</td><td>中</td><td><b>推荐主方案：红操作 / 蓝信息 / 黄奖励</b></td></tr>
+      <tr><td><b>D · 自由创作</b></td><td>6/6</td><td>高</td><td>高</td><td>中高</td><td>中高</td><td>最贴塔1原画，最像“塔”本身</td></tr>
+      <tr><td><b>E · P5 深度</b></td><td>6/6</td><td>高</td><td>低</td><td>极高</td><td>中</td><td>只适合菜单 / 结算 / 奖励，不适合全屏红场</td></tr>
+      <tr><td><b>F · 绝区零</b></td><td>6/6</td><td>中高</td><td>中</td><td>高</td><td>中高</td><td>HUD / 商店 / 宝箱最佳，地图与百科偏吵</td></tr>
+    </tbody>
+  </table>
+
+  <div class="principles" style="margin-top:18px">
+    <div class="principle"><b>最终回答 · C 系列融合</b><span>唯一同时满足“覆盖全部界面、视觉一致、长期舒适”的方案：深色底承载信息，红只标当前操作，蓝只标战斗信息，黄只标奖励。P5 的斜切与网点保留在标题层，P3R 的克制排版用在正文，P4 的黄只做稀有度与结算高光。</span></div>
+    <div class="principle"><b>P5 深度怎么用</b><span>不要全屏红场。把 E 的红场、撕纸、±2° 旋转、漫画网点集中在主菜单、结算、奖励揭晓和 Boss 登场；进入战斗后切回 C 的深色 HUD，避免长时间高对比红底造成视觉疲劳。</span></div>
+    <div class="principle"><b>绝区零怎么用</b><span>把 F 的黄黑工业语言用在战斗 HUD、商店、宝箱和按钮反馈；地图、图鉴、设置改用低饱和线框，否则一局 40 分钟后信息噪音过大。</span></div>
+  </div>
+
+  <div class="section-head">
+    <h2>Shared Skeleton</h2>
+    <span>四套方向共用同一套版式规则：这是“一个模组”而不是“四张皮”的关键。</span>
+  </div>
+  <div class="principles">
+    <div class="principle"><b>01 · 斜切与色块</b><span>主操作区域用平行四边形或实色块建立方向感；内容区保持矩形，保证阅读。</span></div>
+    <div class="principle"><b>02 · 三层信息</b><span>背景（氛围）→ 面板（结构）→ 前景（数值/按钮）。任何装饰不得进入前景层。</span></div>
+    <div class="principle"><b>03 · 一屏一个焦点</b><span>每屏只有一个高对比强调色区域：当前选中、当前可操作、当前奖励。</span></div>
+    <div class="principle"><b>04 · 网点与线稿</b><span>用网点/等高线/刻度做底纹，替代大块渐变；低对比、可平铺、可程序生成。</span></div>
+    <div class="principle"><b>05 · 字体分工</b><span>标题用重型斜体/衬线，正文用无衬线，数字用窄体；中文单独配字重与行高。</span></div>
+    <div class="principle"><b>06 · 动效克制</b><span>只做进入、选中、确认三类动效；持续动画只放在背景，且可关。</span></div>
+  </div>
+
+  <div class="section-head">
+    <h2>Technical Mapping</h2>
+    <span>概念稿对应的塔1补丁点（详细核验见技术可行性报告）。</span>
+  </div>
+  <table class="tech-table">
+    <thead><tr><th>界面</th><th>塔1类 / 资源</th><th>建议手段</th><th>主要风险</th></tr></thead>
+    <tbody>
+      <tr><td><b>主菜单</b></td><td>MainMenuScreen / MenuButton / TitleBackground / ImageMaster.BG_MAIN_MENU</td><td>ImageMaster 路径覆盖 + render Postfix 叠绘</td><td>标题排版、背景动画开销</td></tr>
+      <tr><td><b>战斗 HUD</b></td><td>TopPanel / EndTurnButton / EnergyOrb / AbstractCard / AbstractMonster</td><td>Postfix 叠绘 + 局部字段替换</td><td>信息密度、缩放可读性</td></tr>
+      <tr><td><b>卡牌框架</b></td><td>AbstractCard.render / ImageMaster.CARD_FRAME_*</td><td>贴图路径覆盖 + 牌框内绘</td><td>250×190 热区、中文换行</td></tr>
+      <tr><td><b>遗物 / 药水</b></td><td>AbstractRelic / PotionPopUp / TipHelper</td><td>图标覆盖 + tooltip 版式重绘</td><td>辨识度、颜色语义</td></tr>
+      <tr><td><b>地图</b></td><td>DungeonMapScreen / MapRoomNode / AbstractDungeon.map</td><td>render Postfix 叠绘</td><td>坐标由游戏生成，不能改布局</td></tr>
+      <tr><td><b>商店</b></td><td>ShopScreen / MerchantRoom / purgeCard</td><td>render Postfix + 槽位重排</td><td>价签优先级、商品可点性</td></tr>
+    </tbody>
+  </table>
+
+  <div class="section-head">
+    <h2>Next</h2>
+    <span>先选方向，再补其余界面；不在方向未定时大规模编码。</span>
+  </div>
+  <div class="principles">
+    <div class="principle"><b>Step 1 · 选方向</b><span>在 A/B/C/D 中选一个主方向，或指定 A 的强调色 + B 的排版这类组合。</span></div>
+    <div class="principle"><b>Step 2 · 补全六屏</b><span>角色选择、事件、奖励、篝火、图鉴、结算按同一骨架扩图。</span></div>
+    <div class="principle"><b>Step 3 · 技术验证</b><span>先做“主菜单 + 顶栏”可运行切片，验证贴图覆盖、缩放与兼容。</span></div>
+  </div>
+
+  <footer class="footer">
+    SPIRE UI CONCEPT BOARD · 2026 · 本页为原创概念稿，不含任何第三方游戏素材。
+    方向切换只改变 CSS 变量；所有图形由 HTML/CSS/SVG 现场绘制。
+  </footer>
+
+</main>
+
+<div id="dirNow" class="dir-now">A · P5 红黑</div>
+<div id="toast" class="toast"></div>
+<script src="app.js?v=8"></script>
+</body>
+</html>

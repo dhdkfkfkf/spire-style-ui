@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 图书馆</title>
+<link rel="stylesheet" href="event.css?v=2">
+</head>
+<body>
+
+<div class="proto-controls">
+  <a class="back" href="map.html">← 地图</a>
+  <button class="ratio-btn" id="ratioBtn">RATIO 16:9</button>
+  <button class="ratio-btn" id="motionBtn">MOTION ON</button>
+</div>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="hud">
+      <header class="top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // EVENT</div>
+          <div class="act-line">
+            <span class="act-num">05</span>
+            <div class="act-name">
+              <h1>图书馆</h1>
+              <div class="latin">THE LIBRARY</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>SECT. 05</b><span>EVENT RECORD</span><i></i></div>
+        </div>
+        <div class="top-stats">
+          <div><span>FLOOR</span><b>15</b><small>/ 50</small></div>
+          <div><span>HP</span><b id="hpTop">62</b><small>/ 80</small></div>
+          <div><span>GOLD</span><b id="goldTop">248</b></div>
+        </div>
+        <div class="top-status">
+          <div class="dot"></div>
+          <span>EVENT <b id="eventState">UNRESOLVED</b></span>
+          <span>ARCHIVE <b>OPEN</b></span>
+        </div>
+      </header>
+
+      <div class="body">
+        <aside class="event-art">
+          <div class="art-slot">
+            <div class="spine-label">ORIGINAL EVENT ART</div>
+            <div class="book">
+              <div class="book-mark"></div>
+              <div class="book-page">
+                <span>THE LIBRARY</span>
+                <b>无题册子</b>
+                <i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+            <div class="art-lock">ART LOCKED // 原画不动</div>
+          </div>
+          <div class="art-caption">EVENT 05 // THE LIBRARY</div>
+        </aside>
+
+        <section class="event-main">
+          <div class="event-kicker">EVENT TEXT // 事件记录</div>
+          <h2>没有书名的册子</h2>
+          <p>书架之间悬浮着一本没有书名的册子。纸页没有风，却在自己翻动。</p>
+          <p>你伸手，指尖停在第一页。上面的字迹像是你的，又像是很久以前某个人的。</p>
+
+          <div class="choices" id="choices">
+            <button class="choice" data-choice="read" data-title="阅读残页" data-effect="获得 1 张卡牌" data-hp="0" data-gold="0">
+              <span class="ch-idx">01</span>
+              <span class="ch-text"><b>阅读残页</b><small>READ THE FRAGMENT</small></span>
+              <span class="ch-effect">获得 1 张卡牌</span>
+              <span class="ch-arrow">→</span>
+            </button>
+            <button class="choice" data-choice="copy" data-title="抄写索引" data-effect="失去 8 点生命 · 获得 75 金币" data-hp="-8" data-gold="75">
+              <span class="ch-idx">02</span>
+              <span class="ch-text"><b>抄写索引</b><small>COPY THE INDEX</small></span>
+              <span class="ch-effect">-8 HP · +75 G</span>
+              <span class="ch-arrow">→</span>
+            </button>
+            <button class="choice" data-choice="leave" data-title="合上册子" data-effect="不获得任何东西" data-hp="0" data-gold="0">
+              <span class="ch-idx">03</span>
+              <span class="ch-text"><b>合上册子</b><small>CLOSE THE BOOK</small></span>
+              <span class="ch-effect">离开</span>
+              <span class="ch-arrow">→</span>
+            </button>
+          </div>
+
+          <div class="result" id="result">
+            <span>RESULT // 结果</span>
+            <b id="resultText">尚未选择</b>
+            <small id="resultSub">选择一条分支，记录会写入档案。</small>
+          </div>
+
+          <blockquote class="event-quote">
+            <span>EXCERPT // 摘录</span>
+            <p>“书页上没有日期。只有你的名字，和下一次攀登的层数。”</p>
+          </blockquote>
+        </section>
+      </div>
+
+      <footer class="bottom">
+        <div class="manifest">
+          <span>EVENT LOG</span>
+          <b id="logText">AWAITING CHOICE</b>
+        </div>
+        <button id="proceed">PROCEED // 继续 →</button>
+      </footer>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="event.js?v=1"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

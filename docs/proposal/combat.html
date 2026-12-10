@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 战斗 HUD</title>
+<link rel="stylesheet" href="combat.css?v=11">
+</head>
+<body>
+
+<div class="proto-controls">
+  <a class="back" href="hero.html">← 主菜单</a>
+  <button class="ratio-btn" id="ratioBtn">RATIO 16:9</button>
+  <button class="ratio-btn" id="safeToggle">SAFE</button>
+  <button class="ratio-btn" id="motionBtn">MOTION ON</button>
+  <a class="ratio-btn" href="reward.html">奖励 →</a>
+  <a class="ratio-btn" href="map.html">地图 →</a>
+</div>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+    <div class="safe-area" id="safeArea"></div>
+
+    <div class="hud">
+      <header class="topbar">
+        <div class="group">
+          <div class="avatar"><img src="assets/char-chatgpt-q.png" alt=""></div>
+          <div class="who"><span>UI MASCOT // 007</span><b>CHATGPT</b></div>
+        </div>
+        <div class="hp-block">
+          <div class="hp-label">HP <b>62</b><span> / 80</span></div>
+          <div class="hpbar seg"><i style="width:77.5%"></i></div>
+        </div>
+        <div class="block-hex small"><b>9</b><small>BLOCK</small></div>
+        <div class="stats">
+          <div><span>ACT</span><b>II</b></div>
+          <div><span>FLOOR</span><b>12</b></div>
+          <div><span>GOLD</span><b>248</b></div>
+        </div>
+        <div class="potions">
+          <div class="slot" data-name="火焰药水" data-rarity="普通 · COMMON" data-desc="对目标造成 20 点伤害。" data-flavor="“别摇。”"><i style="background:#e34b4b"></i><em>3</em></div>
+          <div class="slot" data-name="格挡药水" data-rarity="普通 · COMMON" data-desc="获得 12 点格挡。" data-flavor="“先站住。”"><i style="background:#4fb8ff"></i><em>3</em></div>
+          <div class="slot" data-name="力量药水" data-rarity="罕见 · UNCOMMON" data-desc="获得 2 点力量。" data-flavor="“再用力一点。”"><i style="background:#ffd23f"></i><em>2</em></div>
+        </div>
+        <div class="piles">
+          <div><span>抽牌</span><b>18</b></div>
+          <div><span>弃牌</span><b>6</b></div>
+          <div><span>消耗</span><b>2</b></div>
+        </div>
+        <div class="asc">A10</div>
+      </header>
+
+      <section class="battlefield" id="battlefield">
+        <div class="relic-row">
+          <div class="relic" data-name="罗盘" data-rarity="稀有 · RARE" data-desc="每场战斗开始时，抽 1 张牌。若本回合未打出攻击牌，再抽 1 张。" data-flavor="“方向不是答案，只是让你敢继续走。”"><span>◈</span></div>
+          <div class="relic" data-name="断刃" data-rarity="罕见 · UNCOMMON" data-desc="攻击牌造成的伤害 +1。" data-flavor="“断过的地方，最硬。”"><span>†</span></div>
+          <div class="relic" data-name="心石" data-rarity="普通 · COMMON" data-desc="最大生命 +8。" data-flavor="“它还在跳。”"><span>♥</span></div>
+          <div class="relic" data-name="窥视" data-rarity="罕见 · UNCOMMON" data-desc="每回合首次查看抽牌堆时，额外查看 1 张。" data-flavor="“看见，不等于理解。”"><span>◎</span></div>
+          <div class="relic" data-name="古币" data-rarity="普通 · COMMON" data-desc="获得 50 金币。" data-flavor="“旧时代的汇率。”"><span>¤</span></div>
+          <div class="relic" data-name="羽笔" data-rarity="稀有 · RARE" data-desc="每回合第一张技能牌费用 -1。" data-flavor="“写下即生效。”"><span>✎</span></div>
+        </div>
+
+        <div class="turn-banner" id="turnBanner">PLAYER TURN <b>// 你的回合</b></div>
+
+        <div class="player" id="player">
+          <div class="player-figure">
+            <div class="player-placeholder">
+              <span class="ph-label">ORIGINAL CHARACTER</span>
+              <b class="ph-name">IRONCLAD</b>
+              <span class="ph-sub">原版角色 · 原画不动</span>
+            </div>
+            <div class="block-hex"><b>9</b><small>BLOCK</small></div>
+          </div>
+          <div class="player-bars">
+            <div class="hpbar seg"><i style="width:77.5%"></i></div>
+            <div class="hp-text">62 / 80</div>
+          </div>
+          <div class="statuses">
+            <span class="status buff">力量 +2</span>
+            <span class="status buff">敏捷 +1</span>
+            <span class="status">仪式 1</span>
+          </div>
+        </div>
+
+        <div class="enemies" id="enemies">
+          <div class="enemy" data-name="INDEX SENTINEL" data-zh="索引守卫" data-intent="12" data-hp="64">
+            <div class="intent atk">⚔ <b>12</b></div>
+            <div class="body sentinel"><span class="ring r1"></span><span class="ring r2"></span><span class="eye"></span></div>
+            <div class="ename">索引守卫 <small>INDEX SENTINEL</small></div>
+            <div class="hpbar seg"><i style="width:64%"></i></div>
+            <div class="statuses"><span class="status debuff">易伤 2</span></div>
+          </div>
+          <div class="enemy" data-name="PAPER WRAITH" data-zh="纸页幽影" data-intent="8" data-hp="42">
+            <div class="intent buff">✦ <b>8</b></div>
+            <div class="body wraith">
+              <span class="strip s1"></span><span class="strip s2"></span><span class="strip s3"></span>
+              <span class="strip s4"></span><span class="strip s5"></span>
+              <span class="core"></span>
+            </div>
+            <div class="ename">纸页幽影 <small>PAPER WRAITH</small></div>
+            <div class="hpbar seg"><i style="width:42%"></i></div>
+            <div class="statuses"><span class="status buff">力量 +3</span></div>
+          </div>
+          <div class="enemy" data-name="CIPHER HOUND" data-zh="密文猎犬" data-intent="6" data-hp="38">
+            <div class="intent atk">☠ <b>6</b></div>
+            <div class="body hound">
+              <svg viewBox="0 0 190 150" fill="none" stroke="var(--red)" stroke-width="3">
+                <polygon points="30,80 60,50 130,50 165,80 150,110 70,110 45,100"/>
+                <polygon points="60,50 75,20 110,20 130,50"/>
+                <path d="M70 110 L55 145 M100 110 L95 148 M135 110 L150 145"/>
+                <path d="M30 80 L5 60 M165 80 L188 55"/>
+                <circle cx="88" cy="72" r="5" fill="var(--red)" stroke="none"/>
+                <circle cx="118" cy="72" r="5" fill="var(--red)" stroke="none"/>
+                <path d="M70 92 L85 100 L100 92 L115 100 L130 92" stroke-width="2"/>
+              </svg>
+            </div>
+            <div class="ename">密文猎犬 <small>CIPHER HOUND</small></div>
+            <div class="hpbar seg"><i style="width:38%"></i></div>
+            <div class="statuses"><span class="status debuff">虚弱 1</span></div>
+          </div>
+        </div>
+
+        <div class="scope-note">MONSTER ART LOCKED // 仅换意图 / 血条 / 状态</div>
+
+        <div class="reticle" id="reticle"><i></i><i></i><i></i><i></i></div>
+
+        <div class="combat-log" id="combatLog">
+          <div>&gt; 档案同步完成</div>
+          <div>&gt; 威胁等级 03</div>
+          <div>&gt; 敌方意图已解析</div>
+          <div>&gt; 原画锁定：卡图 / 角色 / 怪物</div>
+        </div>
+        <div class="threat">THREAT <b>03</b></div>
+      </section>
+
+      <footer class="bottom">
+        <div class="piles-left">
+          <div class="pilebox"><span>抽牌堆</span><b>18</b></div>
+        </div>
+
+        <div class="energy" id="energy"><b>3</b><small>ENERGY</small></div>
+
+        <div class="hand" id="hand">
+          <div class="card attack" data-cost="1" data-name="打击">
+            <div class="cost">1</div><div class="art"><span class="art-lock">原版卡图</span></div>
+            <div class="name">打击</div><div class="type">ATTACK · 攻击</div>
+            <div class="desc">造成 6 点伤害。</div><div class="rarity"></div>
+          </div>
+          <div class="card skill" data-cost="1" data-name="防御">
+            <div class="cost">1</div><div class="art"><span class="art-lock">原版卡图</span></div>
+            <div class="name">防御</div><div class="type">SKILL · 技能</div>
+            <div class="desc">获得 5 点格挡。</div><div class="rarity"></div>
+          </div>
+          <div class="card attack" data-cost="2" data-name="重击">
+            <div class="cost">2</div><div class="art"><span class="art-lock">原版卡图</span></div>
+            <div class="name">重击</div><div class="type">ATTACK · 攻击</div>
+            <div class="desc">造成 14 点伤害。</div><div class="rarity"></div>
+          </div>
+          <div class="card power" data-cost="1" data-name="燃烧">
+            <div class="cost">1</div><div class="art"><span class="art-lock">原版卡图</span></div>
+            <div class="name">燃烧</div><div class="type">POWER · 能力</div>
+            <div class="desc">每回合获得 2 点力量。</div><div class="rarity"></div>
+          </div>
+          <div class="card skill" data-cost="2" data-name="壁垒">
+            <div class="cost">2</div><div class="art"><span class="art-lock">原版卡图</span></div>
+            <div class="name">壁垒</div><div class="type">SKILL · 技能</div>
+            <div class="desc">格挡不再在回合开始时清除。</div><div class="rarity"></div>
+          </div>
+        </div>
+
+        <div class="endturn" id="endTurn"><span>结束<br>回合</span><small>END TURN</small></div>
+
+        <div class="piles-right">
+          <div class="pilebox"><span>弃牌堆</span><b>6</b></div>
+          <div class="pilebox"><span>消耗堆</span><b>2</b></div>
+        </div>
+      </footer>
+    </div>
+
+    <div class="hover-layer" id="hoverLayer">
+      <div class="preview-wrap" id="previewWrap">
+        <div class="card preview-card" id="cardPreview"></div>
+        <div class="preview-note">CARD PREVIEW // 原版卡图</div>
+      </div>
+      <div class="tip" id="hoverTip">
+        <div class="tip-kind" id="tipKind">RELIC</div>
+        <h4 id="tipName">罗盘</h4>
+        <div class="tip-rarity" id="tipRarity">稀有 · RARE</div>
+        <p id="tipDesc"></p>
+        <em id="tipFlavor"></em>
+        <div class="tip-lock">ART LOCKED // 原画不动</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="combat.js?v=9"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

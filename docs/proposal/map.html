@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 城市</title>
+<link rel="stylesheet" href="map.css?v=5">
+</head>
+<body>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg"></div>
+    <div class="grid"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="map-hud">
+      <header class="map-top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // MAP</div>
+          <div class="act-line">
+            <span class="act-num">II</span>
+            <div class="act-name">
+              <h1>城市</h1>
+              <div class="latin">THE CITY</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>ACT II</b><span>SECT. 02</span><i></i></div>
+        </div>
+        <div class="top-stats">
+          <div><span>FLOOR</span><b>15</b><small>/ 50</small></div>
+          <div><span>VISITED</span><b>11</b></div>
+          <div><span>SEED</span><b>0x5P1R3</b></div>
+        </div>
+        <div class="top-status">
+          <div class="dot"></div>
+          <span>MAP INTEGRITY <b>98%</b></span>
+          <span>THREAT <b>03</b></span>
+        </div>
+      </header>
+
+      <div class="map-body">
+        <div class="map-canvas" id="mapCanvas">
+          <svg class="edges" id="edges" viewBox="0 0 1100 760" preserveAspectRatio="none"></svg>
+          <div class="nodes" id="nodes"></div>
+          <div class="map-tip" id="mapTip">
+            <div class="mt-kind" id="mtKind">FIGHT // 战斗</div>
+            <h4 id="mtName">旧档案室</h4>
+            <div class="mt-floor" id="mtFloor">FLOOR 13</div>
+            <p id="mtDesc">普通的守卫房间。</p>
+            <div class="mt-state" id="mtState">可到达</div>
+          </div>
+        </div>
+
+        <aside class="map-legend" id="legend">
+          <div class="legend-head"><span>MAP LEGEND</span><b>图例</b></div>
+          <div class="legend-row" data-type="fight">
+            <span class="lg-shape fight"></span><span class="lg-name">战斗 <small>FIGHT</small></span><span class="lg-count">12</span>
+          </div>
+          <div class="legend-row" data-type="elite">
+            <span class="lg-shape elite"></span><span class="lg-name">精英 <small>ELITE</small></span><span class="lg-count">3</span>
+          </div>
+          <div class="legend-row" data-type="rest">
+            <span class="lg-shape rest"></span><span class="lg-name">休息处 <small>REST</small></span><span class="lg-count">2</span>
+          </div>
+          <div class="legend-row" data-type="shop">
+            <span class="lg-shape shop"></span><span class="lg-name">商店 <small>SHOP</small></span><span class="lg-count">1</span>
+          </div>
+          <div class="legend-row" data-type="event">
+            <span class="lg-shape event"></span><span class="lg-name">未知 <small>EVENT</small></span><span class="lg-count">4</span>
+          </div>
+          <div class="legend-row" data-type="treasure">
+            <span class="lg-shape treasure"></span><span class="lg-name">宝箱 <small>TREASURE</small></span><span class="lg-count">1</span>
+          </div>
+          <div class="legend-row" data-type="boss">
+            <span class="lg-shape boss"></span><span class="lg-name">首领 <small>BOSS</small></span><span class="lg-count">1</span>
+          </div>
+          <div class="legend-note">
+            悬停图例高亮同类，点击钉住。红色 = 已走路线，青色 = 可到达。
+          </div>
+          <div class="legend-progress">
+            <span>ACT PROGRESS</span>
+            <div class="bar"><i style="width:30%"></i></div>
+            <b>15 / 50</b>
+          </div>
+        </aside>
+      </div>
+
+      <footer class="map-bottom">
+        <div class="select-info">
+          <span>SELECT ROUTE // 选择路线</span>
+          <b id="selectedName">未选择</b>
+          <small id="selectedDesc">点击青色可到达节点</small>
+        </div>
+        <div class="map-controls">
+          
+          <span class="coords">X 560 / Y 380</span>
+          <button id="ratioBtn">RATIO 16:9</button>
+          <button id="motionBtn">MOTION ON</button>
+          <a href="hero.html">← 主菜单</a>
+        </div>
+      </footer>
+    </div>
+  </div>
+</div>
+
+<script src="map.js?v=2"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

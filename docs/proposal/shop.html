@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 商人</title>
+<link rel="stylesheet" href="shop.css?v=12">
+</head>
+<body>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="shop-hud">
+      <header class="shop-top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // PROCUREMENT</div>
+          <div class="act-line">
+            <span class="act-num">03</span>
+            <div class="act-name">
+              <h1>商人</h1>
+              <div class="latin">MERCHANT</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>TERMINAL 03</b><span>PRICES FIXED</span><i></i></div>
+        </div>
+        <div class="gold"><span>GOLD</span><b id="gold">248</b></div>
+        <div class="status">
+          <span>FLOOR 15</span>
+          <span>MERCHANT <b>ONLINE</b></span>
+          <span>PRICES <b>FIXED</b></span>
+        </div>
+      </header>
+
+      <div class="shop-body">
+        <div class="merchant">
+          <div class="merchant-placeholder">
+            <span>ORIGINAL MERCHANT</span>
+            <b>MERCHANT</b>
+            <small>原版商人 · 原画不动</small>
+          </div>
+          <div class="bubble" id="bubble">看看这些…会自己翻页的书。</div>
+        </div>
+
+        <div class="shelves">
+          <div class="shelf-label"><span>FOR SALE // 货架</span><b>5 CARDS · 3 RELICS / POTIONS</b></div>
+
+          <div class="shelf-row cards">
+            <div class="shop-item" data-price="45" data-name="打击" data-kind="CARD // 卡牌" data-type="ATTACK · 攻击" data-desc="造成 6 点伤害。">
+              <div class="shop-card attack">
+                <div class="cost">1</div><div class="art"><span>原版卡图</span></div>
+                <div class="name">打击</div><div class="type">ATTACK · 攻击</div>
+                <div class="desc">造成 6 点伤害。</div><div class="rarity"></div>
+              </div>
+              <div class="price">45 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item" data-price="50" data-name="防御" data-kind="CARD // 卡牌" data-type="SKILL · 技能" data-desc="获得 5 点格挡。">
+              <div class="shop-card skill">
+                <div class="cost">1</div><div class="art"><span>原版卡图</span></div>
+                <div class="name">防御</div><div class="type">SKILL · 技能</div>
+                <div class="desc">获得 5 点格挡。</div><div class="rarity"></div>
+              </div>
+              <div class="price">50 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item" data-price="78" data-name="重击" data-kind="CARD // 卡牌" data-type="ATTACK · 攻击" data-desc="造成 14 点伤害。">
+              <div class="shop-card attack">
+                <div class="cost">2</div><div class="art"><span>原版卡图</span></div>
+                <div class="name">重击</div><div class="type">ATTACK · 攻击</div>
+                <div class="desc">造成 14 点伤害。</div><div class="rarity"></div>
+              </div>
+              <div class="price">78 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item" data-price="120" data-name="燃烧" data-kind="CARD // 卡牌" data-type="POWER · 能力" data-desc="每回合获得 2 点力量。">
+              <div class="shop-card power">
+                <div class="cost">1</div><div class="art"><span>原版卡图</span></div>
+                <div class="name">燃烧</div><div class="type">POWER · 能力</div>
+                <div class="desc">每回合获得 2 点力量。</div><div class="rarity"></div>
+              </div>
+              <div class="price">120 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item" data-price="96" data-name="壁垒" data-kind="CARD // 卡牌" data-type="SKILL · 技能" data-desc="格挡不再在回合开始时清除。">
+              <div class="shop-card skill">
+                <div class="cost">2</div><div class="art"><span>原版卡图</span></div>
+                <div class="name">壁垒</div><div class="type">SKILL · 技能</div>
+                <div class="desc">格挡不再在回合开始时清除。</div><div class="rarity"></div>
+              </div>
+              <div class="price">96 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+          </div>
+
+          <div class="service-row">
+          <div class="shelf-row items">
+            <div class="shop-item small" data-price="150" data-name="罗盘" data-kind="RELIC // 遗物" data-type="稀有 · RARE" data-desc="每场战斗开始时，抽 1 张牌。若本回合未打出攻击牌，再抽 1 张。">
+              <div class="item-box relic"><span>◈</span></div>
+              <div class="price">150 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item small" data-price="75" data-name="火焰药水" data-kind="POTION // 药水" data-type="普通 · COMMON" data-desc="对目标造成 20 点伤害。">
+              <div class="item-box potion"><i style="background:#e34b4b"></i></div>
+              <div class="price">75 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+            <div class="shop-item small" data-price="210" data-name="封存箱" data-kind="RELIC // 遗物" data-type="稀有 · RARE" data-desc="每幕开始时，获得 1 个随机遗物。">
+              <div class="item-box treasure"><span>▣</span></div>
+              <div class="price">210 G</div>
+              <div class="sold-stamp">SOLD</div>
+            </div>
+          </div>
+
+          <div class="remove-service" id="removeService">
+            <div class="rs-text">
+              <span>REMOVE CARD // 删除卡牌</span>
+              <b>75 G</b>
+              <small>从牌组中永久移除一张卡。</small>
+            </div>
+            <div class="rs-policy">
+              <span>ONE CARD PER VISIT</span>
+              <span>PERMANENT REMOVAL</span>
+              <span>NO REFUNDS</span>
+            </div>
+            <button id="removeBtn">选择卡牌</button>
+          </div>
+        </div>
+
+          <div class="stock-manifest">
+            <div class="sm-cell"><span>STOCK</span><b id="stockCount">08</b></div>
+            <div class="sm-cell"><span>SOLD</span><b id="soldCount">00</b></div>
+            <div class="sm-cell"><span>RARITY MIX</span><b>R2 / U3 / C3</b></div>
+            <div class="sm-cell"><span>PRICE INDEX</span><b>1.00x</b></div>
+            <div class="sm-note">PRICES FIXED BY THE MERCHANT // 不接受议价</div>
+          </div>
+
+          
+        </div>
+      </div>
+
+      <footer class="shop-bottom">
+        <div class="gold-big"><span>YOUR GOLD</span><b id="goldBig">248</b></div>
+        <div class="hint" id="hint">点击商品购买 · 悬停查看详情</div>
+        <div class="shop-controls">
+          
+          <span class="coords">X 248 / Y 15</span>
+          <button id="ratioBtn">RATIO 16:9</button>
+          <button id="motionBtn">MOTION ON</button>
+          <a href="hero.html">← 主菜单</a>
+        </div>
+      </footer>
+    </div>
+
+    <div class="shop-tip" id="shopTip">
+      <div class="st-kind" id="stKind">CARD // 卡牌</div>
+      <h4 id="stName">打击</h4>
+      <div class="st-price" id="stPrice">45 G</div>
+      <p id="stDesc">造成 6 点伤害。</p>
+      <div class="st-lock">ART LOCKED // 原画不动</div>
+    </div>
+
+    <div class="modal" id="modal">
+      <div class="modal-card">
+        <span>REMOVE CARD // 删除卡牌</span>
+        <h3>确认移除一张卡？</h3>
+        <p>价格 75 G。移除后无法撤销。</p>
+        <div class="modal-actions">
+          <button id="cancelRemove">取消</button>
+          <button id="confirmRemove">确认删除 · 75 G</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="shop.js?v=4"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>

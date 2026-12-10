@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SPIRE ARCHIVE // 休息处</title>
+<link rel="stylesheet" href="scene.css?v=1">
+<link rel="stylesheet" href="rest.css?v=2">
+</head>
+<body>
+
+<div class="proto-controls">
+  <a class="back" href="map.html">← 地图</a>
+  <button class="ratio-btn" id="ratioBtn">RATIO 16:9</button>
+  <button class="ratio-btn" id="motionBtn">MOTION ON</button>
+</div>
+
+<div class="viewport">
+  <div class="screen" id="screen">
+    <div class="bg rest-bg"></div>
+    <div class="shade"></div>
+    <div class="scan"></div>
+    <div class="noise"></div>
+
+    <div class="hud">
+      <header class="top">
+        <div class="act">
+          <div class="kicker">SPIRE ARCHIVE // REST SITE</div>
+          <div class="act-line">
+            <span class="act-num">06</span>
+            <div class="act-name">
+              <h1>休息处</h1>
+              <div class="latin">REST SITE</div>
+            </div>
+          </div>
+          <div class="sect-line"><b>SECT. 06</b><span>RECOVERY RECORD</span><i></i></div>
+        </div>
+        <div class="top-stats">
+          <div><span>FLOOR</span><b>15</b><small>/ 50</small></div>
+          <div><span>HP</span><b id="hpTop">62</b><small>/ 80</small></div>
+          <div><span>GOLD</span><b id="goldTop">248</b></div>
+        </div>
+        <div class="top-status">
+          <div class="dot"></div>
+          <span>REST SITE <b>READY</b></span>
+          <span>FIRE <b>LIT</b></span>
+        </div>
+      </header>
+
+      <div class="body">
+        <aside class="rest-art">
+          <div class="art-slot">
+            <div class="spine-label">REST SITE // 06</div>
+            <div class="fire">
+              <div class="ember"></div>
+              <div class="flame f1"></div>
+              <div class="flame f2"></div>
+              <div class="flame f3"></div>
+              <div class="log l1"></div>
+              <div class="log l2"></div>
+              <div class="log l3"></div>
+            </div>
+            <div class="art-lock">ART LOCKED // 原画不动</div>
+          </div>
+          <div class="art-caption">REST SITE 06 // THE CITY</div>
+        </aside>
+
+        <section class="rest-main">
+          <div class="rest-kicker">REST PROTOCOL // 恢复协议</div>
+          <h2>今晚怎么过？</h2>
+          <p>火还在烧。你可以把伤口交给睡眠，也可以把一张牌交给火。</p>
+
+          <div class="options" id="options">
+            <button class="option" data-choice="rest">
+              <span class="opt-icon flame-icon"></span>
+              <span class="opt-text"><b>休息</b><small>REST</small></span>
+              <span class="opt-desc">恢复 30% 最大生命</span>
+              <span class="opt-value">+18 HP</span>
+            </button>
+            <button class="option" data-choice="smith">
+              <span class="opt-icon smith-icon"></span>
+              <span class="opt-text"><b>锻造</b><small>SMITH</small></span>
+              <span class="opt-desc">升级一张卡牌</span>
+              <span class="opt-value">UPGRADE</span>
+            </button>
+          </div>
+
+          <div class="result" id="result">
+            <span>RESULT // 结果</span>
+            <b id="resultText">尚未选择</b>
+            <small id="resultSub">休息或锻造，二选一。</small>
+          </div>
+
+          <div class="rest-manifest">
+            <div><span>MAX HP</span><b>80</b></div>
+            <div><span>HEAL RATE</span><b>30%</b></div>
+            <div><span>SMITH</span><b>1 CARD</b></div>
+            <div><span>STATUS</span><b>FIRE LIT</b></div>
+          </div>
+
+          <blockquote class="rest-quote">
+            <span>EXCERPT // 摘录</span>
+            <p>“火焰不会替你选择。它只负责把夜熬过去。”</p>
+          </blockquote>
+        </section>
+      </div>
+
+      <footer class="bottom">
+        <div class="manifest">
+          <span>RECOVERY LOG</span>
+          <b id="logText">AWAITING CHOICE</b>
+        </div>
+        <button id="proceed">PROCEED // 继续 →</button>
+      </footer>
+    </div>
+
+    <div class="upgrade-modal" id="upgradeModal">
+      <div class="upgrade-card">
+        <div class="um-head">
+          <span>SMITH // 锻造</span>
+          <b>选择一张卡牌升级</b>
+          <button id="closeUpgrade">×</button>
+        </div>
+        <div class="um-cards" id="umCards">
+          <button class="ucard" data-name="打击+">
+            <div class="ucard-frame attack">
+              <div class="uc-cost">1</div>
+              <div class="uc-art"><span>原版卡图</span></div>
+              <div class="uc-name">打击<span>+</span></div>
+              <div class="uc-type">ATTACK · 攻击</div>
+              <div class="uc-desc">造成 9 点伤害。</div>
+              <div class="uc-foot">UPGRADE // 01</div>
+            </div>
+          </button>
+          <button class="ucard" data-name="防御+">
+            <div class="ucard-frame skill">
+              <div class="uc-cost">1</div>
+              <div class="uc-art"><span>原版卡图</span></div>
+              <div class="uc-name">防御<span>+</span></div>
+              <div class="uc-type">SKILL · 技能</div>
+              <div class="uc-desc">获得 8 点格挡。</div>
+              <div class="uc-foot">UPGRADE // 02</div>
+            </div>
+          </button>
+          <button class="ucard" data-name="重击+">
+            <div class="ucard-frame attack">
+              <div class="uc-cost">2</div>
+              <div class="uc-art"><span>原版卡图</span></div>
+              <div class="uc-name">重击<span>+</span></div>
+              <div class="uc-type">ATTACK · 攻击</div>
+              <div class="uc-desc">造成 18 点伤害。</div>
+              <div class="uc-foot">UPGRADE // 03</div>
+            </div>
+          </button>
+        </div>
+        <div class="um-foot">点击卡牌完成升级 · 只能升级一张</div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+  </div>
+</div>
+
+<script src="rest.js?v=1"></script>
+<script src="style-switch.js?v=1"></script>
+</body>
+</html>
