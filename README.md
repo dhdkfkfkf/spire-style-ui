@@ -1,5 +1,7 @@
 # spire-style — 尖塔风格 UI：杀戮尖塔 1 全界面换皮
 
+English: [README.en.md](README.en.md)
+
 目标：给《杀戮尖塔 1》（12-18-2022 / ModTheSpire 3.30 / BaseMod / StSLib）做一套
 **H1 档案终端**风格的界面皮肤，模块化、节点级接管，未覆盖处自动回退原版。
 

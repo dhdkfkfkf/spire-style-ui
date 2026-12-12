@@ -6,7 +6,7 @@ SUBJECT 01–07 — pick one on the bottom rail of the main menu.
 
 Also published on Steam Workshop as **AI娘主界面换皮** (PublishedFileID `3853412712`).
 
-![ChatGPT main menu](shots/shot-1-chatgpt.png)
+![ChatGPT main menu](docs/workshop/shots/shot-1-chatgpt.png)
 
 ## What you get
 
@@ -23,11 +23,11 @@ Also published on Steam Workshop as **AI娘主界面换皮** (PublishedFileID `3
 - **Vanilla in-run** — cards, relics, enemies and combat stay untouched. Only the
   main-menu layer changes.
 
-![DeepSeek main menu](shots/shot-2-deepseek.png)
+![DeepSeek main menu](docs/workshop/shots/shot-2-deepseek.png)
 
-![Kimi main menu](shots/shot-3-kimi.png)
+![Kimi main menu](docs/workshop/shots/shot-3-kimi.png)
 
-![All seven girls](shots/lineup.jpg)
+![All seven girls](docs/workshop/shots/lineup.jpg)
 
 ## Requirements
 
