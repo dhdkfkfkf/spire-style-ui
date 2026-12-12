@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>创意工坊简介草稿 · AI娘主界面换皮</title>
+<style>
+  :root{
+    --bg:#1b2838; --panel:#171a21; --card:#16202d; --line:#2a475e;
+    --text:#c7d5e0; --dim:#8ba0b0; --red:#d7263d; --paper:#efeee8;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text);
+    font:15px/1.75 "Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif;
+  }
+  .draftbar{
+    background:#0e141b; color:var(--dim); font-size:12px; letter-spacing:.08em;
+    padding:8px 24px; border-bottom:1px solid var(--line);
+  }
+  .draftbar b{color:var(--red);letter-spacing:.12em}
+  .wrap{max-width:940px;margin:0 auto;padding:36px 24px 80px}
+  h1{
+    font-size:30px;line-height:1.3;color:var(--paper);margin:0 0 6px;
+    font-weight:800;letter-spacing:.02em;
+  }
+  .sub{color:var(--dim);font-size:13px;margin-bottom:28px}
+  .sub .dot{color:var(--red)}
+  .lead{font-size:16px;color:#dfe7ee;margin:0 0 18px}
+  h2{
+    font-size:19px;color:var(--paper);margin:42px 0 14px;padding-left:12px;
+    border-left:3px solid var(--red);font-weight:700;
+  }
+  p{margin:0 0 14px}
+  ul{margin:0 0 14px;padding-left:22px}
+  li{margin:0 0 8px}
+  b{color:#eaf1f7}
+  .k{color:var(--red);font-weight:700}
+  figure{margin:22px 0 30px}
+  figure img{
+    display:block;width:100%;height:auto;border-radius:4px;
+    border:1px solid var(--line);box-shadow:0 8px 30px rgba(0,0,0,.45);
+  }
+  figcaption{color:var(--dim);font-size:12px;margin-top:8px;letter-spacing:.04em}
+  .box{
+    background:var(--card);border:1px solid var(--line);border-radius:4px;
+    padding:16px 18px;margin:0 0 16px;
+  }
+  .box p:last-child{margin-bottom:0}
+  .fine{border-top:1px solid var(--line);margin-top:44px;padding-top:16px;color:var(--dim);font-size:12px}
+  code{background:#0e141b;padding:1px 6px;border-radius:3px;color:#e0e6ec;font-size:13px}
+  .tags span{
+    display:inline-block;background:#223449;border:1px solid var(--line);
+    border-radius:3px;padding:2px 10px;margin:0 8px 8px 0;font-size:12px;color:#a9c1d4;
+  }
+</style>
+</head>
+<body>
+  <div class="draftbar"><b>草稿预览</b> · 创意工坊简介 v1 · 截图位置即正文插图顺序</div>
+  <div class="wrap">
+
+    <h1>尖塔档案 SPIRE // ARCHIVE</h1>
+    <div class="sub">AI娘主界面换皮 <span class="dot">/</span> 版本 0.3.0 <span class="dot">/</span> 杀戮尖塔 1 · ModTheSpire</div>
+
+    <p class="lead"><b>把《杀戮尖塔》的主界面，改成一座只属于你的 AI 档案终端。</b></p>
+    <p>冷色金属、红色分级印章、扫描线与编号档案。七位 AI 娘以「SUBJECT 01–07」的身份列档，想换谁，在主界面底部点一下。</p>
+
+    <figure>
+      <img src="shots/shot-1-chatgpt.png" alt="ChatGPT 主界面">
+      <figcaption>ChatGPT · SUBJECT 01 —— 档案终端主界面</figcaption>
+    </figure>
+
+    <h2>主界面上有什么</h2>
+    <ul>
+      <li><b>档案终端主界面</b>：标题、菜单、顶栏底栏全部重绘，替换原版天空、云层、火焰与 Logo；菜单保留「继续攀登 / 新的轮回 / 每日挑战 / 图鉴 / 设置 / 退出」。</li>
+      <li><b>七位 AI 娘</b>：ChatGPT、Claude、DeepSeek、Gemini、GLM、Kimi、Qwen，每位一套立绘、影子与 Q 版挂件。</li>
+      <li><b>SUBJECT 01–07 一键切换</b>：主界面底栏点数字即换人，立即生效，不用重启。</li>
+      <li><b>Q 助手</b>：主界面下方的小 Q 娘，几秒换一句台词气泡（哇酷哇酷 / 菲比啰比 / 欧鲸鲸）。</li>
+      <li><b>启动页与弹窗</b>：启动画面、放弃本局的确认弹窗、档案铭牌统一成 H1 风格。</li>
+      <li><b>局内不动</b>：牌局、卡牌、遗物、怪物保持原版；只换主界面这一层，不碰玩法与平衡。</li>
+    </ul>
+
+    <figure>
+      <img src="shots/shot-2-deepseek.png" alt="DeepSeek 主界面">
+      <figcaption>DeepSeek · SUBJECT 03 —— 底栏点数字即可换人</figcaption>
+    </figure>
+
+    <h2>怎么装</h2>
+    <div class="box">
+      <p>需要：杀戮尖塔 <b>12-18-2022</b>、ModTheSpire <b>3.30.0+</b>、<b>BaseMod</b>、<b>StSLib</b>。</p>
+      <p>1. 订阅本模组。<br>
+         2. 在 ModTheSpire 里勾选「AI娘主界面换皮」，确认 BaseMod、StSLib 也勾上。<br>
+         3. 进游戏，主界面即生效。底栏 SUBJECT 01–07 切换角色。</p>
+    </div>
+
+    <figure>
+      <img src="shots/shot-3-kimi.png" alt="Kimi 主界面">
+      <figcaption>Kimi · SUBJECT 06 —— 七套立绘、影子与 Q 版挂件</figcaption>
+    </figure>
+
+    <figure>
+      <img src="shots/lineup.jpg" alt="七位 AI 娘阵容">
+      <figcaption>七位 AI 娘阵容总览（可作工坊封面）</figcaption>
+    </figure>
+
+    <h2>兼容</h2>
+    <ul>
+      <li>与花园、求解器、字修等常用模组共存。</li>
+      <li>同时装了会接管局内界面的模组时，本模组会自动回退到原版渲染，避免互相抢界面。</li>
+      <li>只替换主界面贴图与界面层，不改数值、卡牌与玩法逻辑。</li>
+    </ul>
+
+    <h2>常见问题</h2>
+    <div class="box">
+      <p><b>进游戏没变化？</b><br>确认 ModTheSpire 已勾选本模组，且没有同时启用旧版 <code>arkui.jar</code>（两个一起开会抢贴图）。</p>
+      <p><b>想换回原版？</b><br>在 ModTheSpire 里取消勾选即可，不会改动游戏本体文件。</p>
+      <p><b>能只换角色、不换整套界面吗？</b><br>目前是整套主界面一起生效，暂不支持单独关闭某一屏。</p>
+    </div>
+
+    <h2>更新</h2>
+    <ul>
+      <li><b>v0.3.0</b> —— 主界面重做为 H1 档案终端；七位 AI 娘上线；启动页与确认弹窗统一风格；修正编码问题。</li>
+    </ul>
+
+    <hr style="border:none;border-top:1px solid var(--line);margin:48px 0 0">
+
+    <h1 style="font-size:25px;margin-top:36px">SPIRE // ARCHIVE — AI Girl Main Menu Reskin</h1>
+    <p class="lead">Turn Slay the Spire's main menu into your own AI archive terminal.</p>
+    <p>Cold steel, red classification stamps, scan lines and numbered dossiers. Seven AI girls are filed as SUBJECT 01–07 — pick one on the bottom rail of the main menu.</p>
+
+    <h2>What you get</h2>
+    <ul>
+      <li><b>Archive-terminal main menu</b> — title, menu and both rails fully redrawn, replacing the vanilla sky, clouds, flames and logo. The six vanilla entries stay where they were: Continue / New Run / Daily Climb / Archive / Settings / Exit.</li>
+      <li><b>Seven AI girls</b> — ChatGPT, Claude, DeepSeek, Gemini, GLM, Kimi and Qwen; each with a full-body figure, shadow and chibi companion.</li>
+      <li><b>SUBJECT 01–07 switching</b> — click a number on the bottom rail; applies instantly, no restart.</li>
+      <li><b>Q assistant</b> — a tiny chibi near the bottom that cycles through short voice lines.</li>
+      <li><b>Boot screen and dialogs</b> — the title screen, the abandon-run confirmation and the name plate share the same H1 look.</li>
+      <li><b>Vanilla in-run</b> — cards, relics, enemies and combat stay untouched. Only the main-menu layer changes.</li>
+    </ul>
+
+    <h2>Install</h2>
+    <div class="box">
+      <p>Requires Slay the Spire <b>12-18-2022</b>, ModTheSpire <b>3.30.0+</b>, <b>BaseMod</b>, <b>StSLib</b>.</p>
+      <p>1. Subscribe to this mod.<br>
+         2. Enable <b>AI娘主界面换皮</b> in ModTheSpire (keep BaseMod and StSLib enabled too).<br>
+         3. Launch the game. Switch characters with SUBJECT 01–07 on the bottom rail.</p>
+    </div>
+
+    <h2>Compatibility</h2>
+    <ul>
+      <li>Coexists with common UI mods (Garden, Solver, font-fix, etc.).</li>
+      <li>If another mod takes over in-run screens, this mod falls back to vanilla rendering so the two don't fight over the same interface.</li>
+      <li>Main-menu textures and UI chrome only — no balance, card or gameplay changes.</li>
+    </ul>
+
+    <h2>FAQ</h2>
+    <div class="box">
+      <p><b>Nothing changed?</b><br>Make sure the mod is enabled in ModTheSpire and the old <code>arkui.jar</code> isn't loaded alongside it.</p>
+      <p><b>Back to vanilla?</b><br>Uncheck the mod in ModTheSpire. Game files are never modified.</p>
+      <p><b>Can I change only the character?</b><br>For now the whole main menu switches together.</p>
+    </div>
+
+    <h2>Changelog</h2>
+    <ul>
+      <li><b>v0.3.0</b> — main menu rebuilt as the H1 archive terminal; seven AI girls; unified boot screen and confirmation dialog; encoding fixes.</li>
+    </ul>
+
+    <h2>标签建议</h2>
+    <div class="tags">
+      <span>UI</span><span>Cosmetic</span><span>Main Menu</span><span>Anime</span><span>Chinese</span>
+    </div>
+
+    <div class="fine">
+      立绘与界面素材为原创 / 生成素材，不使用《明日方舟》等商业作品的原始美术。<br>
+      参考了《杀戮尖塔 2》界面模组的设计思路，未使用其任何素材或代码。
+    </div>
+
+  </div>
+</body>
+</html>
