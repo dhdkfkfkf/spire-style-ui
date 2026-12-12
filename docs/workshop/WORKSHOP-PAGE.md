@@ -27,8 +27,7 @@
 
 [h1]主界面上有什么[/h1]
 [list]
-[*][b]档案终端主界面[/b]：标题、菜单、顶栏底栏全部重绘，替换原版天空、云层、火焰与 Logo；
-    菜单保留「继续攀登 / 新的轮回 / 每日挑战 / 图鉴 / 设置 / 退出」。
+[*][b]档案终端主界面[/b]：标题、菜单、顶栏底栏全部重绘，替换原版天空、云层、火焰与 Logo。
 [*][b]七位 AI 娘[/b]：ChatGPT、Claude、DeepSeek、Gemini、GLM、Kimi、Qwen，
     每位一套立绘、影子与 Q 版挂件。
 [*][b]SUBJECT 01–07 一键切换[/b]：主界面底栏点数字即换人，立即生效，不用重启。
@@ -116,7 +115,7 @@
 
 主界面上有什么
 
-· 档案终端主界面：标题、菜单、顶栏底栏全部重绘，替换原版天空、云层、火焰与 Logo；菜单保留「继续攀登 / 新的轮回 / 每日挑战 / 图鉴 / 设置 / 退出」。
+· 档案终端主界面：标题、菜单、顶栏底栏全部重绘，替换原版天空、云层、火焰与 Logo。
 · 七位 AI 娘：ChatGPT、Claude、DeepSeek、Gemini、GLM、Kimi、Qwen，每位一套立绘、影子与 Q 版挂件。
 · SUBJECT 01–07 一键切换：主界面底栏点数字即换人，立即生效，不用重启。
 · Q 助手：主界面下方的小 Q 娘，几秒换一句台词气泡（哇酷哇酷 / 菲比啰比 / 欧鲸鲸）。
@@ -163,8 +162,7 @@ Seven AI girls are filed as SUBJECT 01–07 — pick one on the bottom rail of t
 [h1]What you get[/h1]
 [list]
 [*][b]Archive-terminal main menu[/b] — title, menu and both rails fully redrawn, replacing the vanilla
-    sky, clouds, flames and logo. The six vanilla entries stay where they were:
-    Continue / New Run / Daily Climb / Archive / Settings / Exit.
+    sky, clouds, flames and logo.
 [*][b]Seven AI girls[/b] — ChatGPT, Claude, DeepSeek, Gemini, GLM, Kimi and Qwen;
     each with a full-body figure, shadow and chibi companion.
 [*][b]SUBJECT 01–07 switching[/b] — click a number on the bottom rail; applies instantly, no restart.

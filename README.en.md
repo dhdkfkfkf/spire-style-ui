@@ -11,8 +11,7 @@ Also published on Steam Workshop as **AI娘主界面换皮** (PublishedFileID `3
 ## What you get
 
 - **Archive-terminal main menu** — title, menu and both rails fully redrawn, replacing the
-  vanilla sky, clouds, flames and logo. The six vanilla entries stay where they were:
-  Continue / New Run / Daily Climb / Archive / Settings / Exit.
+  vanilla sky, clouds, flames and logo.
 - **Seven AI girls** — ChatGPT, Claude, DeepSeek, Gemini, GLM, Kimi and Qwen; each with a
   full-body figure, shadow and chibi companion.
 - **SUBJECT 01–07 switching** — click a number on the bottom rail; applies instantly,
