@@ -36,15 +36,15 @@
 - 基准 `300×420`；卡图 `250×190`。
 - 手牌 `210×294`；商店 `270×378`；奖励 `300×420`。
 - 只缩放，不拉伸；卡图窗口不随卡框变形。
-- 依据：塔1 `AbstractCard.IMG_WIDTH=300/IMG_HEIGHT=420`；ArkUI `300×422` + `250×190`。
+- 依据：塔1 `AbstractCard.IMG_WIDTH=300/IMG_HEIGHT=420`。
 
 ## 5. 主题与分发
 
 - 用户明确：**不要要求玩家另装主题包**；这是塔1 UI mod。
 - 主题默认内置进 jar；外置主题只作高级覆盖。
-- 模组简介不写 ArkUI/塔2；不写“参考 StS2 ArkUI 设计”。
-- 模组名：`尖塔风格 UI`；jar `spire-style.jar`；主题 `spire-style-theme`。
-- 旧 `arkui.jar` 必须删除，避免抢贴图。
+- 模组简介不写任何第三方模组名，也不写“参考某设计”。
+- 模组名：`AI娘主界面换皮`；jar `spire-style.jar`；主题 `spire-style-theme`。
+- 更名前发布的旧 jar 必须删除，避免抢贴图。
 
 ## 6. 可选风格
 

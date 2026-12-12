@@ -27,11 +27,11 @@ public final class SpireStyleMod {
         BaseMod.subscribe(new RoomOverlay());
         BaseMod.subscribe(new MenuChromeOverlay());
         StyleTheme.reset();
-        StyleLog.info("ArkUI initialize; theme available=" + StyleTheme.available());
+        StyleLog.info("spire-style initialize; theme available=" + StyleTheme.available());
         if (StyleTheme.available()) {
-            StyleLog.info("ArkUI theme: " + StyleTheme.summary());
+            StyleLog.info("spire-style theme: " + StyleTheme.summary());
         } else {
-            StyleLog.info("ArkUI running without a theme pack; vanilla textures stay in place");
+            StyleLog.info("spire-style running without a theme pack; vanilla textures stay in place");
         }
     }
 }

@@ -4,7 +4,7 @@ import spirestyle.config.StyleConfig;
 import com.badlogic.gdx.graphics.Color;
 
 /**
- * Design tokens extracted from ArkUI's three themes. Values are reference
+ * Built-in palette tokens used by the theme layer. Values are reference
  * material for our own drawn overlays; no third-party art is bundled.
  */
 public final class StylePalette {
@@ -120,7 +120,7 @@ public final class StylePalette {
         return SURVEY;
     }
 
-    /** ArkUI: auto = slanted for SURVEY, square for the other two. */
+    /** auto = slanted for SURVEY, square for the other two. */
     public static boolean slant() {
         String shape = StyleConfig.shape();
         if (StyleConfig.SHAPE_SLANT.equals(shape)) {

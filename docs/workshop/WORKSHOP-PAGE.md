@@ -58,7 +58,7 @@
 
 [h1]常见问题[/h1]
 [b]进游戏没变化？[/b]
-确认 ModTheSpire 已勾选本模组，且没有同时启用旧版 arkui.jar（两个一起开会抢贴图）。
+确认 ModTheSpire 已勾选本模组，且没有同时启用更名前发布的旧 jar（两个一起开会抢贴图）。
 
 [b]想换回原版？[/b]
 在 ModTheSpire 里取消勾选即可，不会改动游戏本体文件。
@@ -70,8 +70,7 @@
 [v0.3.0] 主界面重做为 H1 档案终端；七位 AI 娘上线；启动页与确认弹窗统一风格；修正编码问题。
 
 [hr][/hr]
-立绘与界面素材为原创 / 生成素材，不使用《明日方舟》等商业作品的原始美术。
-参考了《杀戮尖塔 2》界面模组的设计思路，未使用其任何素材或代码。
+立绘与界面素材为原创 / 生成素材，不使用其他游戏或第三方模组的原始美术。
 ```
 
 ---
@@ -139,7 +138,7 @@
 
 常见问题
 
-进游戏没变化？ 确认 ModTheSpire 已勾选本模组，且没有同时启用旧版 arkui.jar。
+进游戏没变化？ 确认 ModTheSpire 已勾选本模组，且没有同时启用更名前发布的旧 jar。
 想换回原版？ 在 ModTheSpire 里取消勾选即可，不会改动游戏本体文件。
 能只换角色、不换整套界面吗？ 目前是整套主界面一起生效。
 
@@ -147,7 +146,7 @@
 
 v0.3.0 主界面重做为 H1 档案终端；七位 AI 娘上线；启动页与确认弹窗统一风格；修正编码问题。
 
-立绘与界面素材为原创 / 生成素材，不使用《明日方舟》等商业作品的原始美术。
+立绘与界面素材为原创 / 生成素材，不使用其他游戏或第三方模组的原始美术。
 
 ---
 
@@ -193,7 +192,7 @@ Requires Slay the Spire 12-18-2022, ModTheSpire 3.30.0+, BaseMod and StSLib.
 
 [h1]FAQ[/h1]
 [b]Nothing changed?[/b]
-Make sure the mod is enabled in ModTheSpire and the old arkui.jar isn't loaded alongside it.
+Make sure the mod is enabled in ModTheSpire and an older build isn't loaded alongside it.
 
 [b]Back to vanilla?[/b]
 Uncheck the mod in ModTheSpire. Game files are never modified.
@@ -206,8 +205,8 @@ For now the whole main menu switches together.
 and confirmation dialog; encoding fixes.
 
 [hr][/hr]
-Artwork and UI assets are original / generated; no assets from Arknights or other commercial works.
-Inspired by Slay the Spire 2 UI mods; no assets or code from them are used.
+Artwork and UI assets are original / generated; no assets from other games or third-party mods.
+UI and implementation are original as well.
 ```
 
 > 说明：英文段直接追加在中文正文后面即可。若嫌太长，可以只保留

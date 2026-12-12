@@ -10,7 +10,7 @@ import java.io.InputStream;
 import java.util.HashMap;
 import java.util.Map;
 
-/** ArkUI glyph masks recoloured as white icons, loaded on demand. */
+/** Mono glyph masks recoloured as white icons, loaded on demand. */
 public final class UiIcons {
     private static final String ROOT = "spire-style-icons";
     private static final Map<String, Texture> CACHE = new HashMap<String, Texture>();

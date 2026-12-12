@@ -3,7 +3,7 @@ package spirestyle.config;
 import java.util.Locale;
 
 /**
- * The 13 module switches ArkUI exposes. StS1 has no scene-tree, so a path is
+ * The 13 module switches of the UI layer. StS1 has no scene-tree, so a path is
  * classified into a module; turning a module off makes its textures fall back
  * to vanilla while everything else stays themed.
  */

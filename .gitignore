@@ -6,8 +6,9 @@ spire-style-theme-embedded/
 *.class
 *.log
 
-# 第三方参考素材（AGENTS.md：ArkUI 原包、第三方主题、反编译产物不入库）
+# 第三方参考素材（第三方模组原包、主题、反编译产物不入库）
 reference/
+_ref/
 
 # 工具生成的主菜单素材（tools/upscale_chars.py）
 src/main/resources/spire-style-mainmenu/

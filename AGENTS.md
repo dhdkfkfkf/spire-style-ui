@@ -36,7 +36,7 @@ powershell -NoProfile -File scripts/build.ps1
 
 ## 不要做
 
-- 不要把 Arknights 原始素材、ArkUI 原包或第三方主题提交进仓库。
+- 不要把任何第三方模组的原始素材（美术、字体、代码、主题包）提交进仓库。
 - 不要用 `ImageMaster.loadImage` 的返回值做全局缓存键；每个调用点都可能是独立 `Texture`，
   主题层自己按路径缓存一次即可。
 - 不要在 `render()` 里现场 `new Texture` / 读文件；贴图在初始化阶段加载并缓存。

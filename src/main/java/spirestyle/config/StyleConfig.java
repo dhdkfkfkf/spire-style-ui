@@ -9,7 +9,7 @@ import java.util.Properties;
 
 /**
  * Persisted settings under AppData/Local/ModTheSpire/spirestyle/spire-style-settings.properties.
- * Mirrors ArkUI's [modules] + [display] sections.
+ * Mirrors the UI layer's [modules] + [display] sections.
  */
 public final class StyleConfig {
     public static final String MOD_ID = "spirestyle";

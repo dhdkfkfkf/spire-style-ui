@@ -1,7 +1,7 @@
 # 02 · 参考与许可证台账
 
 本文件只回答：**每个参考能借什么、不能借什么、许可证是否允许。**  
-详细源码研究见 `docs/WEB-REFERENCE-RESEARCH.md`；ArkUI 拆解见 `docs/ARKUI-*.md`。
+详细源码研究见 `docs/WEB-REFERENCE-RESEARCH.md`。
 
 ## 1. 八个 GitHub 项目
 
@@ -54,29 +54,7 @@
 - Saira 字体：`docs/proposal/fonts/Saira.ttf` + `Saira-OFL.txt`。
 - 默认仍是 H1；EDGE 关闭。
 
-## 3. ArkUI（塔2）
-
-- 名称：ArkUI 明日方舟风格全界面换皮
-- 作者：Boninall
-- Workshop：`3835187613`，约 15.8 MB
-- 本地研究：`reference/arkui-mod/`、`reference/arkui-pck/`、`reference/arkui-decompiled/`（gitignored）
-- 结论：**只研究结构，不复制素材/代码/主题包。**
-
-关键事实：
-
-- 塔2 Godot 节点级换皮：`NCard`、`NTopBar`、`NMerchantInventory`、`NMapScreen` 等。
-- 13 模块：character、cardframes、hud、map、menus、charselect、events、rooms、gameover、compendium、settings、cursor、banners。
-- 卡框 `Rect2(-150,-211,300,422)`；卡图 `Rect2(-125,-168,250,190)`。
-- 主菜单使用官方 `杀戮尖塔 II / SLAY THE SPIRE II`，不把 `SPIRE ARCHIVE` 当主标题。
-- 商店小字 `PROCUREMENT TERMINAL · MERCHANT`；删牌 `SERVICE / 删牌服务`。
-- 地图使用幕名/`SECT.` 标记，不发明“尖塔之下”。
-
-对本项目的影响：
-
-- H1 的标题、卡牌比例、13 模块、档案标签来自这里。
-- 但不照抄塔2 的节点/素材；塔1 用 Java patch 重做。
-
-## 4. Persona 参考模组（塔2）
+## 3. Persona 参考模组（塔2）
 
 本地包：`E:/BaiduNetdiskDownload/mods/`
 
@@ -92,7 +70,7 @@
 
 - 塔2 `.dll + .pck`，Harmony patch `NEnergyCounter`、`NEndTurnButton`、`NCardRewardSelectionScreen`、`NCharacterSelectButton`、`NCard`。
 - HUD 是独立贴图，如结束回合 512×192、能量球 512×512、牌堆卡面 648×466。
-- 卡图 250×190，大图 500×380；和 ArkUI/塔1 的卡图窗口一致。
+- 卡图 250×190，大图 500×380；和塔1 的卡图窗口一致。
 - 它们**没有**做全局主菜单/地图/商店换皮；只做角色、HUD、卡图、FX。
 
 借用边界：
@@ -100,7 +78,7 @@
 - 可借：按节点换皮、角色专属 HUD、卡图包分离、资产命名、动效节奏。
 - 不可借：Persona 立绘/卡图/音频/UI 贴图；塔2 DLL 代码；角色专属硬编码。
 
-## 5. 本机塔1完整换皮反证
+## 4. 本机塔1完整换皮反证
 
 - `mods/garden.jar`（约 25MB）
 - `mods/zixiu.jar`（约 38MB）
@@ -108,10 +86,8 @@
 它们证明：**塔1 可以做完整 UI/角色换皮**，不是引擎限制。  
 本项目的困难是覆盖率和补丁策略，不是“塔1不能做”。
 
-## 6. 版权总则
+## 5. 版权总则
 
-- Arknights/明日方舟素材版权归 Hypergryph。
-- ArkUI 模组归 Boninall。
-- Persona/Atlus 素材归 Atlus；参考模组无许可证，按 all rights reserved 处理。
-- 本项目不重新分发以上素材；只保留研究副本在 `reference/`（gitignored）。
+- Persona/Atlus 素材归 Atlus；Persona 参考模组无许可证，按 all rights reserved 处理。
+- 本项目不重新分发任何第三方素材；研究副本只放 `reference/`（gitignored）。
 - 对外发布只带自制/已授权素材，并附字体许可证（Saira OFL）。

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate an original Arknights-blueprint placeholder theme for spire-style.
+"""Generate an original archive-terminal placeholder theme for spire-style.
 
 Sizes match the vanilla StS1 textures so game layout is unchanged. The output is
 deliberately geometric (no third-party art) and is gitignored.
@@ -293,7 +293,7 @@ def main() -> None:
     os.makedirs(args.out, exist_ok=True)
     with open(props, "w", encoding="utf-8") as fh:
         fh.write("id=blueprint-placeholder\n")
-        fh.write("name=ArkUI Blueprint Placeholder\n")
+        fh.write("name=spire-style Blueprint Placeholder\n")
         fh.write("version=0.1.0\n")
         fh.write("author=spire-style\n")
         fh.write("gameVersion=12-18-2022\n")

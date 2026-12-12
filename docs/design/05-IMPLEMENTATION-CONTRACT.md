@@ -146,7 +146,7 @@ bash scripts/build.sh
 D:/Steam/steamapps/common/SlayTheSpire/mods/spire-style.jar
 ```
 
-- 旧 `arkui.jar` 必须删除，避免两个模组抢贴图。
+- 更名前发布的旧 jar 必须删除，避免两个版本抢贴图。
 - 主题内置；外置 `spire-style-theme/` 只作高级覆盖。
 - 干净档：BaseMod + StSLib + 本模组。
 - 日志：`SlayTheSpire/spire-style.log`（或当前 `StyleLog` 目标）。

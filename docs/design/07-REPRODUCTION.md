@@ -36,7 +36,7 @@ GAME_DIR=... WORKSHOP_DIR=... JDK_HOME=... bash scripts/build.sh
 
 ## 3. 安装
 
-1. 删除旧的 `mods/arkui.jar`（会与本模组抢贴图）。
+1. 删除更名前发布的旧 jar（会与本模组抢贴图）。
 2. 复制 `mod/spire-style.jar` 到：
 
 ```text
@@ -127,7 +127,7 @@ python -m http.server 8765 --bind 127.0.0.1
 - [ ] 主题内置可解压；外置覆盖可用。
 - [ ] `spire-style.log` 无异常。
 - [ ] `coverage.txt` 覆盖/缺失路径符合预期。
-- [ ] 旧 `arkui.jar` 已删除。
+- [ ] 更名前发布的旧 jar 已删除。
 
 ## 8. 关键证据文件
 
@@ -147,7 +147,7 @@ python -m http.server 8765 --bind 127.0.0.1
 
 ## 9. 禁止
 
-- 不复制 Arknights/ArkUI/Persona 的素材、字体、音频、UI 贴图。
+- 不复制任何第三方模组的素材、字体、音频、UI 贴图。
 - 不把 `reference/` 研究副本打进发布包。
 - 不替换游戏原画/数值/存档。
 - 不用“再加一张 PNG”解决图集/代码绘制/文字。

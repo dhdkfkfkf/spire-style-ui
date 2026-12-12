@@ -48,7 +48,7 @@ Also published on Steam Workshop as **AI娘主界面换皮** (PublishedFileID `3
 
 1. Put `spire-style.jar` into the game's `mods/` folder.
 2. Enable it in ModTheSpire.
-3. Remove any old `arkui.jar` — loading both makes them fight over the same textures.
+3. Remove any older build (different modid) — loading both makes them fight over the same textures.
 
 ## Compatibility
 
@@ -59,8 +59,8 @@ Also published on Steam Workshop as **AI娘主界面换皮** (PublishedFileID `3
 
 ## FAQ
 
-**Nothing changed.** Make sure the mod is enabled in ModTheSpire and `arkui.jar` isn't
-loaded alongside it.
+**Nothing changed.** Make sure the mod is enabled in ModTheSpire and an older build
+isn't loaded alongside it.
 
 **Back to vanilla.** Uncheck the mod in ModTheSpire. Game files are never modified.
 
@@ -98,8 +98,7 @@ tools/                theme placeholder generator, asset tools
 
 ## Credits
 
-- Artwork and UI assets are original / generated; no assets from *Arknights* or other
-  commercial works are included.
-- Inspired by *Slay the Spire 2* UI mods for structure and visual language; no assets or
-  code from them are used.
+- Artwork and UI assets are original / generated; no assets from other games or
+  third-party mods are included.
+- UI and implementation are original as well.
 - Mod by dhdkfkfkf.

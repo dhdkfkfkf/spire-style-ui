@@ -6,7 +6,7 @@
 ## 先读顺序
 
 1. `01-PRINCIPLES.md` — 第一性原理、边界、判断规则
-2. `02-REFERENCES.md` — 8 个 GitHub 项目、Endfield skill、ArkUI、Persona 参考模组、许可证与可借用范围
+2. `02-REFERENCES.md` — 8 个 GitHub 项目、Endfield skill、Persona 参考模组、许可证与可借用范围
 3. `03-VISUAL-SYSTEM.md` — H1 的色板、字体、栅格、组件、卡牌、动效
 4. `04-SCREEN-SPECS.md` — 八屏逐屏规格与缺失界面
 5. `05-IMPLEMENTATION-CONTRACT.md` — 塔1 四类绘制源、模块、路径、补丁策略、当前真实现状
@@ -25,11 +25,9 @@
 
 ## 项目路径
 
-```text
-C:/Users/10797/ZCodeWorkspace/spire-style
-```
+仓库根目录（GitHub：`dhdkfkfkf/spire-style-ui`）
 
-> 旧路径 `spire-arkui` 已不存在；不要再用旧链接。
+> 仓库已更名为 `spire-style-ui`，旧链接会自动跳转。
 
 ## 当前定位
 
